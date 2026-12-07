@@ -39,6 +39,7 @@
         "factions": [
             "Bounty Hunter",
             "Droid",
+            "Droid Destruction Raid",
             "Leader",
             "Scoundrel",
             "Support"
@@ -99,7 +100,6 @@
             "Jedi",
             "Jedi Vanguard",
             "Leader",
-            "Order 66 Raid",
             "Support"
         ],
         "mods": {
@@ -127,11 +127,24 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_adelphiranger.png",
         "side": "light",
         "factions": [
+            "Droid Destruction Raid",
             "New Republic",
             "Rebel",
             "Tank"
         ],
-        "mods": {}
+        "mods": {
+            "square": "Offense",
+            "arrow": "Speed",
+            "diamond": "Defense",
+            "triangle": "Defense",
+            "circle": "Health",
+            "cross": "Defense",
+            "sets": [
+                "Health x2",
+                "Defense x2",
+                "Defense x2"
+            ]
+        }
     },
     {
         "name": "Admiral Ackbar",
@@ -449,6 +462,7 @@
         "factions": [
             "Attacker",
             "Bounty Hunter",
+            "Droid Destruction Raid",
             "Leader",
             "Nightsister",
             "Unaligned Force User"
@@ -461,8 +475,8 @@
             "circle": "Health",
             "cross": "Offense",
             "sets": [
-                "Offense x4",
-                "Crit. Chance x2"
+                "Crit. Chance x2",
+                "Crit. Damage x4"
             ]
         }
     },
@@ -554,6 +568,21 @@
         "avatarName": "charui_b2"
     },
     {
+        "name": "Bail Organa",
+        "uniqueName": "BAILORGANA",
+        "aliases": [
+            "Bail Organa"
+        ],
+        "avatarName": "charui_bailorgana",
+        "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_bailorgana.png",
+        "side": "light",
+        "factions": [
+            "Rebel",
+            "Tank"
+        ],
+        "mods": {}
+    },
+    {
         "name": "Barriss Offee",
         "uniqueName": "BARRISSOFFEE",
         "aliases": [
@@ -570,8 +599,7 @@
             "Healer",
             "Jedi",
             "Jedi Vanguard",
-            "Leader",
-            "Order 66 Raid"
+            "Leader"
         ],
         "mods": {
             "square": "Offense",
@@ -661,8 +689,7 @@
         "side": "light",
         "factions": [
             "Attacker",
-            "Bad Batch",
-            "Order 66 Raid"
+            "Bad Batch"
         ],
         "mods": {
             "square": "Offense",
@@ -1094,7 +1121,6 @@
         "side": "dark",
         "factions": [
             "Attacker",
-            "Order 66 Raid",
             "Pirate",
             "Scoundrel"
         ],
@@ -1274,6 +1300,7 @@
         "factions": [
             "Attacker",
             "Constable",
+            "Droid Destruction Raid",
             "Leader",
             "New Republic",
             "Rebel"
@@ -1366,9 +1393,9 @@
             "square": "Offense",
             "arrow": "Speed",
             "diamond": "Defense",
-            "triangle": "Protection",
-            "circle": "Protection",
-            "cross": "Protection",
+            "triangle": "Health",
+            "circle": "Health",
+            "cross": "Health",
             "sets": [
                 "Health x2",
                 "Speed x4"
@@ -1388,7 +1415,6 @@
         "factions": [
             "Attacker",
             "Leader",
-            "Order 66 Raid",
             "Pirate",
             "Scoundrel"
         ],
@@ -1473,7 +1499,6 @@
         "side": "dark",
         "factions": [
             "Leader",
-            "Order 66 Raid",
             "Pirate",
             "Scoundrel",
             "Support",
@@ -1602,7 +1627,7 @@
             "circle": "Protection",
             "cross": "Potency",
             "sets": [
-                "Offense x4",
+                "Speed x4",
                 "Potency x2"
             ]
         },
@@ -1618,6 +1643,7 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_cassianundercover.png",
         "side": "light",
         "factions": [
+            "Droid Destruction Raid",
             "Leader",
             "Rebel",
             "Rebel Fighter",
@@ -1648,8 +1674,7 @@
         "factions": [
             "Attacker",
             "Clone Trooper",
-            "Empire",
-            "Order 66 Raid"
+            "Empire"
         ],
         "mods": {
             "square": "Offense",
@@ -1885,6 +1910,7 @@
         "side": "light",
         "factions": [
             "Attacker",
+            "Droid Destruction Raid",
             "Rebel",
             "Rebel Fighter"
         ],
@@ -2031,6 +2057,7 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_colonelward.png",
         "side": "light",
         "factions": [
+            "Droid Destruction Raid",
             "New Republic",
             "Support"
         ],
@@ -2178,8 +2205,7 @@
         "side": "light",
         "factions": [
             "Attacker",
-            "Bad Batch",
-            "Order 66 Raid"
+            "Bad Batch"
         ],
         "mods": {
             "square": "Offense",
@@ -2302,7 +2328,6 @@
         "factions": [
             "Clone Trooper",
             "Empire",
-            "Order 66 Raid",
             "Support"
         ],
         "mods": {
@@ -2372,8 +2397,7 @@
             "cross": "Protection",
             "sets": [
                 "Health x2",
-                "Health x2",
-                "Health x2"
+                "Speed x4"
             ]
         }
     },
@@ -2415,6 +2439,7 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_darthjarjar.png",
         "side": "dark",
         "factions": [
+            "Droid Destruction Raid",
             "Gungan",
             "Leader",
             "Sith",
@@ -2601,7 +2626,7 @@
             "square": "Offense",
             "arrow": "Speed",
             "diamond": "Defense",
-            "triangle": "Health",
+            "triangle": "Crit. Damage",
             "circle": "Health",
             "cross": "Potency",
             "sets": [
@@ -2722,7 +2747,7 @@
             "circle": "Protection",
             "cross": "Potency",
             "sets": [
-                "Crit. Damage x4",
+                "Offense x4",
                 "Potency x2"
             ]
         },
@@ -2739,6 +2764,7 @@
         "side": "dark",
         "factions": [
             "Attacker",
+            "Droid Destruction Raid",
             "Empire",
             "Sith"
         ],
@@ -2882,6 +2908,7 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_dedrameero.png",
         "side": "dark",
         "factions": [
+            "Droid Destruction Raid",
             "Empire",
             "ISB",
             "Support"
@@ -2942,8 +2969,7 @@
             "Attacker",
             "Galactic Republic",
             "Jedi",
-            "Jedi Vanguard",
-            "Order 66 Raid"
+            "Jedi Vanguard"
         ],
         "mods": {
             "square": "Offense",
@@ -3001,7 +3027,6 @@
         "factions": [
             "Clone Trooper",
             "Empire",
-            "Order 66 Raid",
             "Support"
         ],
         "mods": {
@@ -3107,6 +3132,23 @@
         "avatarName": "charui_bb_echo"
     },
     {
+        "name": "Edrio Two Tubes",
+        "uniqueName": "EDRIOTWOTUBES",
+        "aliases": [
+            "Edrio Two Tubes"
+        ],
+        "avatarName": "charui_edriotwotubes",
+        "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_edriotwotubes.png",
+        "side": "light",
+        "factions": [
+            "Attacker",
+            "Mercenary",
+            "Rebel",
+            "Rebel Fighter"
+        ],
+        "mods": {}
+    },
+    {
         "name": "Eeth Koth",
         "uniqueName": "EETHKOTH",
         "aliases": [
@@ -3120,12 +3162,11 @@
             "Jedi",
             "Jedi Vanguard",
             "Leader",
-            "Order 66 Raid",
             "Support"
         ],
         "mods": {
             "square": "Offense",
-            "arrow": "Critical Avoidance",
+            "arrow": "Speed",
             "diamond": "Defense",
             "triangle": "Protection",
             "circle": "Protection",
@@ -3262,7 +3303,6 @@
         "side": "light",
         "factions": [
             "Attacker",
-            "Order 66 Raid",
             "Pirate",
             "Scoundrel",
             "Smuggler"
@@ -3716,6 +3756,22 @@
         "avatarName": "charui_zeb_s3"
     },
     {
+        "name": "General Draven",
+        "uniqueName": "GENERALDRAVEN",
+        "aliases": [
+            "General Draven"
+        ],
+        "avatarName": "charui_generaldraven",
+        "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_generaldraven.png",
+        "side": "light",
+        "factions": [
+            "Rebel",
+            "Rebel Fighter",
+            "Support"
+        ],
+        "mods": {}
+    },
+    {
         "name": "General Grievous",
         "uniqueName": "GRIEVOUS",
         "aliases": [
@@ -3807,6 +3863,22 @@
             ]
         },
         "avatarName": "charui_obiwangeneral"
+    },
+    {
+        "name": "General Merrick",
+        "uniqueName": "GENERALMERRICK",
+        "aliases": [
+            "General Merrick"
+        ],
+        "avatarName": "charui_generalmerrick",
+        "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_generalmerrick.png",
+        "side": "light",
+        "factions": [
+            "Attacker",
+            "Rebel",
+            "Rebel Fighter"
+        ],
+        "mods": {}
     },
     {
         "name": "General Skywalker",
@@ -4063,9 +4135,9 @@
             "square": "Offense",
             "arrow": "Speed",
             "diamond": "Defense",
-            "triangle": "Health",
+            "triangle": "Crit. Damage",
             "circle": "Health",
-            "cross": "Health",
+            "cross": "Offense",
             "sets": [
                 "Health x2",
                 "Speed x4"
@@ -4087,7 +4159,6 @@
             "Empire",
             "Fleet Commander",
             "Leader",
-            "Order 66 Raid",
             "Support"
         ],
         "mods": {
@@ -4200,6 +4271,7 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_groguanz.png",
         "side": "light",
         "factions": [
+            "Droid Destruction Raid",
             "Healer",
             "Mandalorian",
             "New Republic",
@@ -4211,7 +4283,7 @@
             "diamond": "Defense",
             "triangle": "Health",
             "circle": "Health",
-            "cross": "Tenacity",
+            "cross": "Health",
             "sets": [
                 "Health x2",
                 "Speed x4"
@@ -4402,7 +4474,6 @@
         "side": "neutral",
         "factions": [
             "Mercenary",
-            "Order 66 Raid",
             "Pirate",
             "Scoundrel",
             "Smuggler",
@@ -4525,7 +4596,6 @@
         "factions": [
             "Bad Batch",
             "Mercenary",
-            "Order 66 Raid",
             "Support"
         ],
         "mods": {
@@ -4756,6 +4826,7 @@
         "factions": [
             "Bounty Hunter",
             "Droid",
+            "Droid Destruction Raid",
             "Leader",
             "Scoundrel",
             "Support"
@@ -4789,7 +4860,6 @@
             "Jedi",
             "Jedi Vanguard",
             "Leader",
-            "Order 66 Raid",
             "Support"
         ],
         "mods": {
@@ -4878,6 +4948,7 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_inquisitorbarriss.png",
         "side": "dark",
         "factions": [
+            "Droid Destruction Raid",
             "Empire",
             "Healer",
             "Inquisitorius",
@@ -5080,6 +5151,7 @@
         "side": "light",
         "factions": [
             "Attacker",
+            "Droid Destruction Raid",
             "Mercenary",
             "Scoundrel",
             "Smuggler"
@@ -5110,8 +5182,7 @@
             "Galactic Republic",
             "Healer",
             "Jedi",
-            "Jedi Vanguard",
-            "Order 66 Raid"
+            "Jedi Vanguard"
         ],
         "mods": {
             "square": "Offense",
@@ -5202,7 +5273,6 @@
             "Galactic Republic",
             "Jedi",
             "Jedi Vanguard",
-            "Order 66 Raid",
             "Tank"
         ],
         "mods": {
@@ -5357,8 +5427,7 @@
             "Galactic Republic",
             "Jedi",
             "Jedi Vanguard",
-            "Leader",
-            "Order 66 Raid"
+            "Leader"
         ],
         "mods": {
             "square": "Offense",
@@ -5386,8 +5455,7 @@
             "Attacker",
             "Galactic Republic",
             "Jedi",
-            "Jedi Vanguard",
-            "Order 66 Raid"
+            "Jedi Vanguard"
         ],
         "mods": {
             "square": "Offense",
@@ -5419,11 +5487,11 @@
         ],
         "mods": {
             "square": "Offense",
-            "arrow": "Critical Avoidance",
+            "arrow": "Speed",
             "diamond": "Defense",
             "triangle": "Health",
             "circle": "Health",
-            "cross": "Tenacity",
+            "cross": "Health",
             "sets": [
                 "Health x2",
                 "Health x2",
@@ -5490,6 +5558,23 @@
             ]
         },
         "avatarName": "charui_jyn"
+    },
+    {
+        "name": "Jyn Erso (Undercover)",
+        "uniqueName": "JYNERSOUNDERCOVER",
+        "aliases": [
+            "Jyn Erso (Undercover)"
+        ],
+        "avatarName": "charui_jynersoundercover",
+        "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_jynersoundercover.png",
+        "side": "light",
+        "factions": [
+            "Attacker",
+            "Rebel",
+            "Rebel Fighter",
+            "Rogue One"
+        ],
+        "mods": {}
     },
     {
         "name": "K-2SO",
@@ -5569,8 +5654,7 @@
             "Galactic Republic",
             "Jedi",
             "Jedi Vanguard",
-            "Leader",
-            "Order 66 Raid"
+            "Leader"
         ],
         "mods": {
             "square": "Offense",
@@ -5630,8 +5714,7 @@
             "Galactic Republic",
             "Jedi",
             "Jedi Vanguard",
-            "Leader",
-            "Order 66 Raid"
+            "Leader"
         ],
         "mods": {
             "square": "Offense",
@@ -5659,7 +5742,6 @@
         "factions": [
             "Clone Trooper",
             "Healer",
-            "Order 66 Raid",
             "Pirate",
             "Scoundrel"
         ],
@@ -5687,6 +5769,7 @@
         "side": "light",
         "factions": [
             "Attacker",
+            "Droid Destruction Raid",
             "Rebel",
             "Rebel Fighter"
         ],
@@ -5727,7 +5810,7 @@
             "diamond": "Defense",
             "triangle": "Protection",
             "circle": "Protection",
-            "cross": "Tenacity",
+            "cross": "Protection",
             "sets": [
                 "Health x2",
                 "Health x2",
@@ -5774,6 +5857,7 @@
         "side": "dark",
         "factions": [
             "Droid",
+            "Droid Destruction Raid",
             "Empire",
             "ISB",
             "Tank"
@@ -6134,8 +6218,7 @@
             "Healer",
             "Jedi",
             "Jedi Vanguard",
-            "Leader",
-            "Order 66 Raid"
+            "Leader"
         ],
         "mods": {
             "square": "Offense",
@@ -6248,6 +6331,7 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_majorpartagaz.png",
         "side": "dark",
         "factions": [
+            "Droid Destruction Raid",
             "Empire",
             "ISB",
             "Leader",
@@ -6277,6 +6361,7 @@
         "side": "light",
         "factions": [
             "Attacker",
+            "Droid Destruction Raid",
             "Jedi",
             "New Republic"
         ],
@@ -6416,6 +6501,7 @@
         "side": "dark",
         "factions": [
             "Attacker",
+            "Droid Destruction Raid",
             "Unaligned Force User"
         ],
         "mods": {
@@ -6443,7 +6529,6 @@
         "side": "light",
         "factions": [
             "Leader",
-            "Order 66 Raid",
             "Pirate",
             "Scoundrel",
             "Smuggler",
@@ -6474,11 +6559,23 @@
         "side": "dark",
         "factions": [
             "Droid",
+            "Droid Destruction Raid",
             "Hutt Cartel",
             "Mercenary",
             "Tank"
         ],
-        "mods": {}
+        "mods": {
+            "square": "Offense",
+            "arrow": "Speed",
+            "diamond": "Defense",
+            "triangle": "Offense",
+            "circle": "Health",
+            "cross": "Potency",
+            "sets": [
+                "Offense x4",
+                "Potency x2"
+            ]
+        }
     },
     {
         "name": "Merrin",
@@ -6652,6 +6749,23 @@
         }
     },
     {
+        "name": "Moroff",
+        "uniqueName": "MOROFF",
+        "aliases": [
+            "Moroff"
+        ],
+        "avatarName": "charui_moroff",
+        "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_moroff.png",
+        "side": "light",
+        "factions": [
+            "Attacker",
+            "Mercenary",
+            "Rebel",
+            "Rebel Fighter"
+        ],
+        "mods": {}
+    },
+    {
         "name": "Mother Talzin",
         "uniqueName": "MOTHERTALZIN",
         "aliases": [
@@ -6703,7 +6817,7 @@
             "cross": "Offense",
             "sets": [
                 "Offense x4",
-                "Crit. Chance x2"
+                "Potency x2"
             ]
         }
     },
@@ -6975,7 +7089,6 @@
         "factions": [
             "Bad Batch",
             "Leader",
-            "Order 66 Raid",
             "Support"
         ],
         "mods": {
@@ -7099,8 +7212,8 @@
             "circle": "Protection",
             "cross": "Offense",
             "sets": [
-                "Offense x4",
-                "Tenacity x2"
+                "Health x2",
+                "Speed x4"
             ]
         },
         "avatarName": "charui_pao"
@@ -7172,7 +7285,6 @@
         "factions": [
             "Galactic Legend",
             "Leader",
-            "Order 66 Raid",
             "Pirate",
             "Scoundrel",
             "Smuggler",
@@ -7205,7 +7317,6 @@
             "Jedi",
             "Jedi Vanguard",
             "Leader",
-            "Order 66 Raid",
             "Tank"
         ],
         "mods": {
@@ -7409,7 +7520,6 @@
             "Jedi",
             "Jedi Vanguard",
             "Leader",
-            "Order 66 Raid",
             "Support"
         ],
         "mods": {
@@ -7436,7 +7546,6 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_quiggold.png",
         "side": "dark",
         "factions": [
-            "Order 66 Raid",
             "Pirate",
             "Scoundrel",
             "Tank"
@@ -7498,6 +7607,7 @@
         "side": "light",
         "factions": [
             "Droid",
+            "Droid Destruction Raid",
             "New Republic",
             "Rebel",
             "Rebel Fighter",
@@ -7556,7 +7666,6 @@
         "factions": [
             "Clone Trooper",
             "Empire",
-            "Order 66 Raid",
             "Tank"
         ],
         "mods": {
@@ -7650,7 +7759,7 @@
             "diamond": "Defense",
             "triangle": "Crit. Damage",
             "circle": "Health",
-            "cross": "Potency",
+            "cross": "Offense",
             "sets": [
                 "Offense x4",
                 "Potency x2"
@@ -7706,8 +7815,8 @@
             "circle": "Protection",
             "cross": "Potency",
             "sets": [
-                "Offense x4",
-                "Potency x2"
+                "Crit. Chance x2",
+                "Crit. Damage x4"
             ]
         },
         "avatarName": "charui_resistancetrooper"
@@ -7765,7 +7874,7 @@
             "cross": "Offense",
             "sets": [
                 "Health x2",
-                "Speed x4"
+                "Offense x4"
             ]
         }
     },
@@ -7870,6 +7979,7 @@
         "side": "light",
         "factions": [
             "Attacker",
+            "Droid Destruction Raid",
             "Hutt Cartel",
             "Leader"
         ],
@@ -7956,7 +8066,6 @@
             "Attacker",
             "Leader",
             "Mercenary",
-            "Order 66 Raid",
             "Pirate",
             "Scoundrel",
             "Smuggler"
@@ -8152,6 +8261,23 @@
         "avatarName": "charui_secondsister"
     },
     {
+        "name": "Sergeant Melshi",
+        "uniqueName": "SERGEANTMELSHI",
+        "aliases": [
+            "Sergeant Melshi"
+        ],
+        "avatarName": "charui_sergeantmelshi",
+        "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_sergeantmelshi.png",
+        "side": "light",
+        "factions": [
+            "Attacker",
+            "Rebel",
+            "Rebel Fighter",
+            "Rogue One"
+        ],
+        "mods": {}
+    },
+    {
         "name": "Seventh Sister",
         "uniqueName": "SEVENTHSISTER",
         "aliases": [
@@ -8196,7 +8322,6 @@
             "Jedi",
             "Jedi Vanguard",
             "Leader",
-            "Order 66 Raid",
             "Support"
         ],
         "mods": {
@@ -8459,7 +8584,6 @@
         "factions": [
             "Attacker",
             "Droid",
-            "Order 66 Raid",
             "Pirate",
             "Scoundrel"
         ],
@@ -8515,6 +8639,7 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_remnantsnowcommander.png",
         "side": "dark",
         "factions": [
+            "Droid Destruction Raid",
             "Empire",
             "Imperial Remnant",
             "Imperial Trooper",
@@ -8598,6 +8723,7 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_lukestarkiller.png",
         "side": "light",
         "factions": [
+            "Droid Destruction Raid",
             "Rebel",
             "Support",
             "Unaligned Force User"
@@ -8655,6 +8781,7 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_stormtrooperconcept.png",
         "side": "dark",
         "factions": [
+            "Droid Destruction Raid",
             "Empire",
             "Imperial Trooper",
             "Tank"
@@ -8714,6 +8841,7 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_stormtrooperluke.png",
         "side": "light",
         "factions": [
+            "Droid Destruction Raid",
             "Leader",
             "Rebel",
             "Support"
@@ -8976,7 +9104,6 @@
             "Galactic Republic",
             "Jedi",
             "Jedi Vanguard",
-            "Order 66 Raid",
             "Tank"
         ],
         "mods": {
@@ -9084,6 +9211,39 @@
         "avatarName": "charui_mandobeskar"
     },
     {
+        "name": "The Mandalorian and Grogu",
+        "uniqueName": "GLMANDOGROGU",
+        "aliases": [
+            "The Mandalorian and Grogu"
+        ],
+        "avatarName": "charui_glmandogrogu",
+        "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_glmandogrogu.png",
+        "side": "light",
+        "factions": [
+            "Attacker",
+            "Bounty Hunter",
+            "Droid Destruction Raid",
+            "Galactic Legend",
+            "Leader",
+            "Mandalorian",
+            "New Republic",
+            "Scoundrel",
+            "Unaligned Force User"
+        ],
+        "mods": {
+            "square": "Offense",
+            "arrow": "Speed",
+            "diamond": "Defense",
+            "triangle": "Crit. Damage",
+            "circle": "Health",
+            "cross": "Offense",
+            "sets": [
+                "Health x2",
+                "Speed x4"
+            ]
+        }
+    },
+    {
         "name": "The Ronin",
         "uniqueName": "THERONIN",
         "aliases": [
@@ -9094,6 +9254,7 @@
         "side": "dark",
         "factions": [
             "Attacker",
+            "Droid Destruction Raid",
             "Sith"
         ],
         "mods": {
@@ -9276,8 +9437,8 @@
             "circle": "Protection",
             "cross": "Offense",
             "sets": [
-                "Offense x4",
-                "Tenacity x2"
+                "Health x2",
+                "Offense x4"
             ]
         },
         "avatarName": "charui_tuskenraider"
@@ -9434,7 +9595,6 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_vane.png",
         "side": "dark",
         "factions": [
-            "Order 66 Raid",
             "Pirate",
             "Scoundrel",
             "Tank"
@@ -9463,6 +9623,7 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_vel.png",
         "side": "light",
         "factions": [
+            "Droid Destruction Raid",
             "Rebel",
             "Rebel Fighter",
             "Support"
@@ -9723,12 +9884,11 @@
         "factions": [
             "Bad Batch",
             "Mercenary",
-            "Order 66 Raid",
             "Tank"
         ],
         "mods": {
             "square": "Offense",
-            "arrow": "Protection",
+            "arrow": "Speed",
             "diamond": "Defense",
             "triangle": "Protection",
             "circle": "Protection",
@@ -9750,6 +9910,7 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_yodadsv.png",
         "side": "dark",
         "factions": [
+            "Droid Destruction Raid",
             "Healer",
             "Sith"
         ],
@@ -9776,6 +9937,7 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_yodachewbacca.png",
         "side": "light",
         "factions": [
+            "Droid Destruction Raid",
             "Galactic Republic",
             "Jedi",
             "Support",
@@ -9924,6 +10086,7 @@
         "avatarURL": "https://game-assets.swgoh.gg/textures/tex.charui_rangerzeb.png",
         "side": "light",
         "factions": [
+            "Droid Destruction Raid",
             "New Republic",
             "Tank"
         ],
@@ -9981,6 +10144,7 @@
         "side": "dark",
         "factions": [
             "Bounty Hunter",
+            "Droid Destruction Raid",
             "Leader",
             "Scoundrel",
             "Tank",

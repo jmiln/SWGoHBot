@@ -7,11 +7,6 @@
                 "type": "Hard Modes (D)",
                 "level": "2-A",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_BT1000_NAME",
-                "name": "Murder And Manners Marquee Event"
             }
         ]
     },
@@ -23,11 +18,6 @@
                 "type": "Hard Modes (D)",
                 "level": "2-F",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_4LOM_NAME",
-                "name": "Mist Hunters I Special Marquee Event"
             }
         ]
     },
@@ -39,11 +29,6 @@
                 "type": "Hard Modes (D)",
                 "level": "3-E",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_50RT_NAME",
-                "name": "Playing The Odds Marquee Event"
             }
         ]
     },
@@ -51,11 +36,6 @@
         "name": "Aayla Secura",
         "defId": "AAYLASECURA",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_INQUISITOR_NAME",
-                "name": "Fanatical Devotion Assault Battles"
-            },
             {
                 "type": "Cantina",
                 "level": "5-B",
@@ -70,23 +50,12 @@
     {
         "name": "Adelphi Ranger",
         "defId": "ADELPHIRANGER",
-        "locations": [
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_ADELPHIRANGER_NAME",
-                "name": "Green Ranger Special Marquee Event"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Admiral Ackbar",
         "defId": "ADMIRALACKBAR",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/10"
@@ -109,11 +78,6 @@
                 "type": "Hard Modes (L)",
                 "level": "6-B",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_ADMIRALPIETT_NAME",
-                "name": "Cunning Commander Marquee Event"
             }
         ]
     },
@@ -125,24 +89,13 @@
                 "type": "Hard Modes (D)",
                 "level": "4-A",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_ADMIRALRADDUS_NAME",
-                "name": "Spark Of Rebellion Marquee Event"
             }
         ]
     },
     {
         "name": "Admiral Trench",
         "defId": "TRENCH",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Ahsoka Tano",
@@ -154,23 +107,8 @@
         "defId": "FULCRUMAHSOKA",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_INQUISITOR_NAME",
-                "name": "Fanatical Devotion Assault Battles"
-            },
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
-            {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/10"
-            },
-            {
-                "type": "Galactic Bounty Event",
-                "locId": "EVENT_GALACTIC_BOUNTY_01_NAME_V2",
-                "name": "Galactic Bounties I Special Event"
             }
         ]
     },
@@ -178,11 +116,6 @@
         "name": "Ahsoka Tano (Snips)",
         "defId": "AHSOKATANO",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_JEDI_NAME",
-                "name": "Places Of Power Assault Battles"
-            },
             {
                 "type": "Cantina Store",
                 "cost": "400 Cantina Tokens/10"
@@ -202,11 +135,6 @@
         "name": "Amilyn Holdo",
         "defId": "AMILYNHOLDO",
         "locations": [
-            {
-                "type": "Galactic Bounty Event",
-                "locId": "EVENT_GALACTIC_BOUNTY_01_NAME_V2",
-                "name": "Galactic Bounties I Special Event"
-            },
             {
                 "type": "Hard Modes (D)",
                 "level": "7-C",
@@ -230,11 +158,6 @@
         "defId": "ASAJVENTRESS",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_SEPARATIST_NAME",
-                "name": "Ground War Assault Battles"
-            },
-            {
                 "type": "Squad Arena Store",
                 "cost": "400 Squad Arena Tokens/10"
             }
@@ -248,11 +171,6 @@
                 "type": "Hard Modes (D)",
                 "level": "9-B",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_ASAJJDARKDISCIPLE_NAME",
-                "name": "Heretic Hunter Special Marquee Event"
             }
         ]
     },
@@ -283,11 +201,6 @@
         "defId": "B2SUPERBATTLEDROID",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_SEPARATIST_NAME",
-                "name": "Ground War Assault Battles"
-            },
-            {
                 "type": "Cantina",
                 "level": "6-D",
                 "locId": "CANTINA"
@@ -299,14 +212,14 @@
         ]
     },
     {
+        "name": "Bail Organa",
+        "defId": "BAILORGANA",
+        "locations": []
+    },
+    {
         "name": "Barriss Offee",
         "defId": "BARRISSOFFEE",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_INQUISITOR_NAME",
-                "name": "Fanatical Devotion Assault Battles"
-            },
             {
                 "type": "Guild Activity Store",
                 "cost": "450 Guild Tokens/10\n200 Mk I Raid Tokens/10"
@@ -348,11 +261,6 @@
                 "type": "Hard Modes (Fleet)",
                 "level": "4-C",
                 "locId": "HARD_FLEET"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_BATCHERS3_NAME",
-                "name": "The Cavalry Has Arrived Ii Special Marquee Event"
             }
         ]
     },
@@ -365,11 +273,6 @@
         "name": "Baze Malbus",
         "defId": "BAZEMALBUS",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Cantina",
                 "level": "5-F",
@@ -385,34 +288,17 @@
     {
         "name": "BB-8",
         "defId": "BB8",
-        "locations": [
-            {
-                "type": "Legendary Event",
-                "locId": "BB8_GUIDE_DETAILS_TITLE",
-                "name": "Pieces And Plans"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Ben Solo",
         "defId": "BENSOLO",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Biggs Darklighter",
         "defId": "BIGGSDARKLIGHTER",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/10"
@@ -458,11 +344,6 @@
                 "type": "Hard Modes (D)",
                 "level": "6-D",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_BOKATAN_NAME",
-                "name": "Tales From The Outer Rim Vi Marquee Event"
             }
         ]
     },
@@ -488,13 +369,7 @@
     {
         "name": "Boba Fett, Scion of Jango",
         "defId": "BOBAFETTSCION",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Bodhi Rook",
@@ -503,11 +378,6 @@
             {
                 "type": "Galactic War Store",
                 "cost": "400 Galactic War Tokens/10"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_ROGUEONESHIP_NAME",
-                "name": "The Spark Of Scarif Special Marquee Event"
             }
         ]
     },
@@ -519,11 +389,6 @@
                 "type": "Hard Modes (D)",
                 "level": "8-D",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_BOSSNASS_NAME",
-                "name": "Battlefield: Naboo I Special Marquee Event"
             }
         ]
     },
@@ -546,11 +411,6 @@
                 "type": "Hard Modes (D)",
                 "level": "2-C",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_BOUSHH_NAME",
-                "name": "My Kind Of Scum Marquee Event"
             }
         ]
     },
@@ -562,11 +422,6 @@
                 "type": "Hard Modes (Fleet)",
                 "level": "2-A",
                 "locId": "HARD_FLEET"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_BRUTUS_NAME",
-                "name": "Fortune Favors The Bold I Special Marquee Event"
             }
         ]
     },
@@ -578,24 +433,13 @@
                 "type": "Hard Modes (D)",
                 "level": "2-A",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_BT1000_NAME",
-                "name": "Murder And Manners Marquee Event"
             }
         ]
     },
     {
         "name": "C-3PO",
         "defId": "C3POLEGENDARY",
-        "locations": [
-            {
-                "type": "Legendary Event",
-                "locId": "C3POLEGENDARY_GUIDE_DETAILS_TITLE",
-                "name": "Contact Protocol"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Cad Bane",
@@ -620,11 +464,6 @@
                 "type": "Cantina",
                 "level": "1-F",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_CALKESTIS_NAME",
-                "name": "Stories Of Survival I Marquee Event"
             }
         ]
     },
@@ -646,11 +485,6 @@
             {
                 "type": "Hard Modes (D)",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_CARSONTEVA_NAME",
-                "name": "Classified Information Special Marquee Event"
             }
         ]
     },
@@ -662,16 +496,6 @@
                 "type": "Cantina",
                 "level": "6-F",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_CAPTAINDROGAN_NAME",
-                "name": "Rebel Rouser Marquee Event"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_BWINGREBEL_NAME",
-                "name": "Sky Saber Special Marquee Event"
             }
         ]
     },
@@ -683,11 +507,6 @@
                 "type": "Hard Modes (L)",
                 "level": "8-C",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_CAPTAINENOCH_NAME",
-                "name": "Undying Legion Iii Special Marquee Event"
             }
         ]
     },
@@ -695,11 +514,6 @@
         "name": "Captain Han Solo",
         "defId": "HOTHHAN",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Cantina",
                 "level": "7-D",
@@ -715,11 +529,6 @@
                 "type": "Hard Modes (Fleet)",
                 "level": "1-A",
                 "locId": "HARD_FLEET"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_ITHANO_NAME",
-                "name": "Trouble On The Horizon I Special Marquee Event"
             }
         ]
     },
@@ -741,11 +550,6 @@
                 "type": "Hard Modes (D)",
                 "level": "3-F",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_CAPTAINREX_NAME",
-                "name": "The Lost Commander Marquee Event"
             }
         ]
     },
@@ -757,11 +561,6 @@
                 "type": "Cantina",
                 "level": "6-A",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_CAPTAINSILVO_NAME",
-                "name": "Fortune Favors The Bold Iii Special Marquee Event"
             }
         ]
     },
@@ -773,11 +572,6 @@
                 "type": "Cantina",
                 "level": "2-A",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_CAPTAINTARPALS_NAME",
-                "name": "Battlefield: Naboo Ii Special Marquee Event"
             }
         ]
     },
@@ -789,11 +583,6 @@
                 "type": "Hard Modes (D)",
                 "level": "5-E",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_CARADUNE_NAME",
-                "name": "Tales From The Outer Rim I Marquee Event"
             }
         ]
     },
@@ -812,11 +601,6 @@
         "name": "Cassian Andor",
         "defId": "CASSIANANDOR",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Guild Events Store",
                 "cost": "400 Mk I Guild Event Tokens/10"
@@ -840,11 +624,6 @@
                 "type": "Hard Modes (L)",
                 "level": "2-E",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_APPO_NAME",
-                "name": "Executing Orders I Special Marquee Event"
             }
         ]
     },
@@ -870,34 +649,18 @@
                 "type": "Hard Modes (L)",
                 "level": "3-A",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_CEREJUNDA_NAME",
-                "name": "Stories Of Survival Ii Marquee Event"
             }
         ]
     },
     {
         "name": "Chewbacca",
         "defId": "CHEWBACCALEGENDARY",
-        "locations": [
-            {
-                "type": "Legendary Event",
-                "locId": "CHEWBACCALEGENDARY_GUIDE_DETAILS_TITLE",
-                "name": "One Famous Wookiee"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Chief Chirpa",
         "defId": "CHIEFCHIRPA",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EWOK_NAMEV2",
-                "name": "Forest Moon Assault Battles"
-            },
             {
                 "type": "Cantina",
                 "level": "5-D",
@@ -920,11 +683,6 @@
         "defId": "CHIRRUTIMWE",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
-            {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/10"
             }
@@ -934,11 +692,6 @@
         "name": "Chopper",
         "defId": "CHOPPERS3",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Cantina Store",
                 "cost": "400 Cantina Tokens/10"
@@ -961,11 +714,6 @@
             {
                 "type": "Hard Modes (D)",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_CINTA_NAME",
-                "name": "Faith In The Dark Special Marquee Event"
             }
         ]
     },
@@ -973,11 +721,6 @@
         "name": "Clone Sergeant - Phase I",
         "defId": "CLONESERGEANTPHASEI",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_JEDI_NAME",
-                "name": "Places Of Power Assault Battles"
-            },
             {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/10"
@@ -1021,11 +764,6 @@
             {
                 "type": "Hard Modes (D)",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_BISHOP_NAME",
-                "name": "Eyes On The Outer Rim Special Marquee Event"
             }
         ]
     },
@@ -1036,24 +774,13 @@
             {
                 "type": "Guild Events Store",
                 "cost": "1750 Mk III Guild Event Tokens/5"
-            },
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
             }
         ]
     },
     {
         "name": "Commander Luke Skywalker",
         "defId": "COMMANDERLUKESKYWALKER",
-        "locations": [
-            {
-                "type": "Hero's Journey",
-                "locId": "COMMANDERLUKESKYWALKER_GUIDE_DETAILS_TITLE",
-                "name": "Luke Skywalker"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Coruscant Underworld Police",
@@ -1070,11 +797,6 @@
         "defId": "COUNTDOOKU",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_SEPARATIST_NAME",
-                "name": "Ground War Assault Battles"
-            },
-            {
                 "type": "Cantina",
                 "level": "6-G",
                 "locId": "CANTINA"
@@ -1089,11 +811,6 @@
                 "type": "Hard Modes (L)",
                 "level": "7-D",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_CROSSHAIRS3_NAME",
-                "name": "The Cavalry Has Arrived V Special Marquee Event"
             }
         ]
     },
@@ -1116,11 +833,6 @@
         "defId": "CT5555",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_JEDI_NAME",
-                "name": "Places Of Power Assault Battles"
-            },
-            {
                 "type": "Cantina Store",
                 "cost": "400 Cantina Tokens/10"
             },
@@ -1140,11 +852,6 @@
         "defId": "CT7567",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_JEDI_NAME",
-                "name": "Places Of Power Assault Battles"
-            },
-            {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/10"
             },
@@ -1162,11 +869,6 @@
                 "type": "Hard Modes (L)",
                 "level": "3-C",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_OPERATIVE_NAME",
-                "name": "Executing Orders Ii Special Marquee Event"
             }
         ]
     },
@@ -1178,35 +880,18 @@
                 "type": "Hard Modes (L)",
                 "level": "1-C",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_DARKTROOPER_NAME",
-                "name": "Tales From The Outer Rim V Marquee Event"
             }
         ]
     },
     {
         "name": "Dark Trooper Moff Gideon",
         "defId": "MOFFGIDEONS3",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Darth Bane",
         "defId": "DARTHBANE",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Darth Jar Jar",
@@ -1217,11 +902,6 @@
         "name": "Darth Malak",
         "defId": "DARTHMALAK",
         "locations": [
-            {
-                "type": "Epic Confrontation",
-                "locId": "MYTHICEVENT_STAR_FORGE_SHOWDOWN_V2",
-                "name": "Star Forge Showdown Epic Confrontation"
-            },
             {
                 "type": "Guild Activity Store",
                 "cost": "1750 Mk II Raid Tokens/5"
@@ -1235,13 +915,7 @@
     {
         "name": "Darth Malgus",
         "defId": "DARTHMALGUS",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Darth Maul",
@@ -1260,34 +934,17 @@
     {
         "name": "Darth Nihilus",
         "defId": "DARTHNIHILUS",
-        "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_DARKSIDE_NAME",
-                "name": "Secrets And Shadows Assault Battle"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Darth Revan",
         "defId": "DARTHREVAN",
-        "locations": [
-            {
-                "type": "Hero's Journey",
-                "locId": "EVENT_JOURNEY_DARTHREVAN_NAME",
-                "name": "Scourge Of The Old Republic Ancient Journey"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Darth Sidious",
         "defId": "DARTHSIDIOUS",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_DARKSIDE_NAME",
-                "name": "Secrets And Shadows Assault Battle"
-            },
             {
                 "type": "Squad Arena Store",
                 "cost": "400 Squad Arena Tokens/10"
@@ -1313,11 +970,6 @@
                 "type": "Cantina",
                 "level": "7-G",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_DARTHTALON_NAME",
-                "name": "Hand Of The One Sith Marquee Event"
             }
         ]
     },
@@ -1336,11 +988,6 @@
         "defId": "VADER",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EMPIRE_NAME_V3",
-                "name": "Military Might Assault Battles"
-            },
-            {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/5"
             }
@@ -1353,11 +1000,6 @@
             {
                 "type": "Hard Modes (D)",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_VADERDUELSEND_NAME",
-                "name": "What Remains Special Marquee Event"
             }
         ]
     },
@@ -1369,11 +1011,6 @@
                 "type": "Cantina",
                 "level": "7-E",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_DASHRENDAR_NAME",
-                "name": "Shadows Of The Empire Marquee Event"
             }
         ]
     },
@@ -1392,11 +1029,6 @@
         "defId": "DEATHTROOPER",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EMPIRE_NAME_V3",
-                "name": "Military Might Assault Battles"
-            },
-            {
                 "type": "Cantina",
                 "level": "8-A",
                 "locId": "CANTINA"
@@ -1411,11 +1043,6 @@
                 "type": "Hard Modes (D)",
                 "level": "8-A",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_DEATHTROOPERPERIDEA_NAME",
-                "name": "Undying Legion Ii  Special Marquee Event"
             }
         ]
     },
@@ -1426,11 +1053,6 @@
             {
                 "type": "Hard Modes (D)",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_DEDRAMEERO_NAME",
-                "name": "Cold Ambition Special Marquee Event"
             }
         ]
     },
@@ -1441,11 +1063,6 @@
             {
                 "type": "Guild Activity Store",
                 "cost": "450 Guild Tokens/10\n200 Mk I Raid Tokens/10"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_PUNISHINGONE_NAME",
-                "name": "Punishing Pursuit Special Marquee Event"
             }
         ]
     },
@@ -1457,11 +1074,6 @@
                 "type": "Cantina",
                 "level": "3-E",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_DEPABILLABA_NAME",
-                "name": "Twilight Of The Jedi Ii Special Marquee Event"
             }
         ]
     },
@@ -1469,11 +1081,6 @@
         "name": "Director Krennic",
         "defId": "DIRECTORKRENNIC",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EMPIRE_NAME_V3",
-                "name": "Military Might Assault Battles"
-            },
             {
                 "type": "Guild Events Store",
                 "cost": "400 Mk I Guild Event Tokens/10"
@@ -1493,11 +1100,6 @@
                 "type": "Cantina",
                 "level": "4-E",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_DISGUISEDCLONETROOPER_NAME",
-                "name": "Executing Orders Iii Special Marquee Event"
             }
         ]
     },
@@ -1524,13 +1126,13 @@
                 "type": "Hard Modes (L)",
                 "level": "7-D",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_BADBATCHECHO_NAME",
-                "name": "Clone Force 99 Iv  Marquee Event"
             }
         ]
+    },
+    {
+        "name": "Edrio Two Tubes",
+        "defId": "EDRIOTWOTUBES",
+        "locations": []
     },
     {
         "name": "Eeth Koth",
@@ -1550,11 +1152,6 @@
                 "type": "Hard Modes (L)",
                 "level": "2-C",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_EIGHTHBROTHER_NAME",
-                "name": "Ruthless Efficiency Iv Marquee Event"
             }
         ]
     },
@@ -1571,34 +1168,17 @@
     {
         "name": "Emperor Palpatine",
         "defId": "EMPERORPALPATINE",
-        "locations": [
-            {
-                "type": "Legendary Event",
-                "locId": "PROGRESSIONEVENT_EMPERORS_END_NAME_V2",
-                "name": "Emperor's Demise Legendary Event"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Enfys Nest",
         "defId": "ENFYSNEST",
-        "locations": [
-            {
-                "type": "Galactic Bounty Event",
-                "locId": "EVENT_GALACTIC_BOUNTY_01_NAME_V2",
-                "name": "Galactic Bounties I Special Event"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Ewok Elder",
         "defId": "EWOKELDER",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EWOK_NAMEV2",
-                "name": "Forest Moon Assault Battles"
-            },
             {
                 "type": "Guild Activity Store",
                 "cost": "450 Guild Tokens/10\n200 Mk I Raid Tokens/10"
@@ -1607,11 +1187,6 @@
                 "type": "Hard Modes (L)",
                 "level": "2-A",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Heroic Event",
-                "locId": "EVENT_HEROIC_ATST_NAME",
-                "name": "Endor Escalation Heroic Battle"
             }
         ]
     },
@@ -1620,19 +1195,9 @@
         "defId": "EWOKSCOUT",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EWOK_NAMEV2",
-                "name": "Forest Moon Assault Battles"
-            },
-            {
                 "type": "Hard Modes (L)",
                 "level": "2-A",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Heroic Event",
-                "locId": "EVENT_HEROIC_ATST_NAME",
-                "name": "Endor Escalation Heroic Battle"
             }
         ]
     },
@@ -1640,16 +1205,6 @@
         "name": "Ezra Bridger",
         "defId": "EZRABRIDGERS3",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_INQUISITOR_NAME",
-                "name": "Fanatical Devotion Assault Battles"
-            },
             {
                 "type": "Cantina",
                 "level": "2-B",
@@ -1668,13 +1223,7 @@
     {
         "name": "Ezra Bridger (Exile)",
         "defId": "EZRAEXILE",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Fennec Shand",
@@ -1684,11 +1233,6 @@
                 "type": "Hard Modes (L)",
                 "level": "6-C",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_FENNECSHAND_NAME",
-                "name": "Tales From The Outer Rim Vii Marquee Event"
             }
         ]
     },
@@ -1700,11 +1244,6 @@
                 "type": "Cantina",
                 "level": "4-A",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_FIFTHBROTHER_NAME",
-                "name": "Ruthless Efficiency V Marquee Event"
             }
         ]
     },
@@ -1790,11 +1329,6 @@
         "defId": "GARSAXON",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EMPIRE_NAME_V3",
-                "name": "Military Might Assault Battles"
-            },
-            {
                 "type": "Cantina",
                 "level": "2-E",
                 "locId": "CANTINA"
@@ -1809,11 +1343,6 @@
         "name": "Garazeb \"Zeb\" Orrelios",
         "defId": "ZEBS3",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Cantina",
                 "level": "1-G",
@@ -1830,14 +1359,14 @@
         ]
     },
     {
+        "name": "General Draven",
+        "defId": "GENERALDRAVEN",
+        "locations": []
+    },
+    {
         "name": "General Grievous",
         "defId": "GRIEVOUS",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_SEPARATIST_NAME",
-                "name": "Ground War Assault Battles"
-            },
             {
                 "type": "Cantina",
                 "locId": "CANTINA"
@@ -1855,23 +1384,12 @@
     {
         "name": "General Hux",
         "defId": "GENERALHUX",
-        "locations": [
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_GENERALHUX_NAME",
-                "name": "Ruthless General Marquee Event"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "General Kenobi",
         "defId": "GENERALKENOBI",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_INQUISITOR_NAME",
-                "name": "Fanatical Devotion Assault Battles"
-            },
             {
                 "type": "Guild Activity Store",
                 "cost": "700 Mk I Raid Tokens/5"
@@ -1879,14 +1397,14 @@
         ]
     },
     {
+        "name": "General Merrick",
+        "defId": "GENERALMERRICK",
+        "locations": []
+    },
+    {
         "name": "General Skywalker",
         "defId": "GENERALSKYWALKER",
         "locations": [
-            {
-                "type": "Epic Confrontation",
-                "locId": "EPIC_CONFRONTATION_CLASH_ON_KAMINO_NAME",
-                "name": "Clash On Kamino Epic Confrontation"
-            },
             {
                 "type": "Guild Activity Store",
                 "cost": "1750 Mk II Raid Tokens/5"
@@ -1905,11 +1423,6 @@
                 "type": "Cantina",
                 "level": "3-G",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_GENERALSYNDULLA_NAME",
-                "name": "Lost And Found Iii  Special Marquee Event"
             }
         ]
     },
@@ -1917,11 +1430,6 @@
         "name": "General Veers",
         "defId": "VEERS",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EMPIRE_NAME_V3",
-                "name": "Military Might Assault Battles"
-            },
             {
                 "type": "Guild Events Store",
                 "cost": "400 Mk I Guild Event Tokens/10"
@@ -1949,11 +1457,6 @@
         "defId": "GEONOSIANSOLDIER",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_SEPARATIST_NAME",
-                "name": "Ground War Assault Battles"
-            },
-            {
                 "type": "Cantina",
                 "level": "1-A",
                 "locId": "CANTINA"
@@ -1969,11 +1472,6 @@
         "defId": "GEONOSIANSPY",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_SEPARATIST_NAME",
-                "name": "Ground War Assault Battles"
-            },
-            {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/10"
             }
@@ -1982,45 +1480,22 @@
     {
         "name": "Grand Admiral Thrawn",
         "defId": "GRANDADMIRALTHRAWN",
-        "locations": [
-            {
-                "type": "Legendary Event",
-                "locId": "GRANDADMIRALTHRAWN_GUIDE_DETAILS_TITLE",
-                "name": "Artist Of War"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Grand Inquisitor",
         "defId": "GRANDINQUISITOR",
-        "locations": [
-            {
-                "type": "Legendary Event",
-                "locId": "GRANDINQUISITOR_JOURNEY_GUIDE_EVENT_TITLE_V2",
-                "name": "Dark Times"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Grand Master Yoda",
         "defId": "GRANDMASTERYODA",
-        "locations": [
-            {
-                "type": "Legendary Event",
-                "locId": "PROGRESSIONEVENT_GRANDMASTERS_TRAINING_NAME_V2",
-                "name": "Grand Master's Training Legendary Event"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Grand Moff Tarkin",
         "defId": "GRANDMOFFTARKIN",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EMPIRE_NAME_V3",
-                "name": "Military Might Assault Battles"
-            },
             {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/10"
@@ -2043,11 +1518,6 @@
                 "type": "Cantina",
                 "level": "8-E",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_GREATMOTHERS_NAME",
-                "name": "Veil Of Shadows Ii  Special Elite Marquee Event"
             }
         ]
     },
@@ -2069,11 +1539,6 @@
                 "type": "Hard Modes (L)",
                 "level": "3-E",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_GREEFKARGA_NAME",
-                "name": "Tales From The Outer Rim Ii Marquee Event"
             }
         ]
     },
@@ -2084,11 +1549,6 @@
             {
                 "type": "Hard Modes (L)",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_GOPHER_NAME",
-                "name": "Small But Mighty Special Marquee Event"
             }
         ]
     },
@@ -2100,11 +1560,6 @@
                 "type": "Hard Modes (L)",
                 "level": "6-A",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_BOOMADIER_NAME",
-                "name": "Battlefield: Naboo Iii Special Marquee Event"
             }
         ]
     },
@@ -2116,11 +1571,6 @@
                 "type": "Hard Modes (Fleet)",
                 "level": "4-D",
                 "locId": "HARD_FLEET"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_GUNGANPHALANX_NAME",
-                "name": "Battlefield: Naboo Iv Special Marquee Event"
             }
         ]
     },
@@ -2128,11 +1578,6 @@
         "name": "Han Solo",
         "defId": "HANSOLO",
         "locations": [
-            {
-                "type": "Galactic Bounty Event",
-                "locId": "EVENT_GALACTIC_BOUNTY_01_NAME_V2",
-                "name": "Galactic Bounties I Special Event"
-            },
             {
                 "type": "Guild Activity Store",
                 "cost": "700 Mk I Raid Tokens/5"
@@ -2143,11 +1588,6 @@
         "name": "Hera Syndulla",
         "defId": "HERASYNDULLAS3",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Guild Events Store",
                 "cost": "400 Mk I Guild Event Tokens/10"
@@ -2163,11 +1603,6 @@
         "name": "Hermit Yoda",
         "defId": "HERMITYODA",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_INQUISITOR_NAME",
-                "name": "Fanatical Devotion Assault Battles"
-            },
             {
                 "type": "Cantina",
                 "locId": "CANTINA"
@@ -2200,11 +1635,6 @@
                 "type": "Cantina",
                 "level": "1-D",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_HONDO_NAME",
-                "name": "Good Business Marquee Event"
             }
         ]
     },
@@ -2212,11 +1642,6 @@
         "name": "Hoth Rebel Scout",
         "defId": "HOTHREBELSCOUT",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Cantina Store",
                 "cost": "400 Cantina Tokens/10"
@@ -2237,11 +1662,6 @@
         "defId": "HOTHREBELSOLDIER",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
-            {
                 "type": "Guild Events Store",
                 "cost": "400 Mk I Guild Event Tokens/10"
             },
@@ -2260,11 +1680,6 @@
                 "type": "Hard Modes (L)",
                 "level": "5-B",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_BADBATCHHUNTER_NAME",
-                "name": "Clone Force 99 I Marquee Event"
             }
         ]
     },
@@ -2276,11 +1691,6 @@
                 "type": "Cantina",
                 "level": "4-D",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_HUNTERS3_NAME",
-                "name": "The Cavalry Has Arrived Iii Special Marquee Event"
             }
         ]
     },
@@ -2292,11 +1702,6 @@
                 "type": "Hard Modes (L)",
                 "level": "3-F",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_HUYANG_NAME",
-                "name": "Lost And Found Ii  Special Marquee Event"
             }
         ]
     },
@@ -2308,11 +1713,6 @@
                 "type": "Hard Modes (L)",
                 "level": "4-D",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_IDENVERSIOEMPIRE_NAME",
-                "name": "Embers Of The Empire Marquee Event"
             }
         ]
     },
@@ -2320,11 +1720,6 @@
         "name": "IG-100 MagnaGuard",
         "defId": "MAGNAGUARD",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_SEPARATIST_NAME",
-                "name": "Ground War Assault Battles"
-            },
             {
                 "type": "Cantina",
                 "level": "3-C",
@@ -2355,11 +1750,6 @@
                 "type": "Hard Modes (Fleet)",
                 "level": "2-C",
                 "locId": "HARD_FLEET"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_IG12_NAME",
-                "name": "Metal Mediator Marquee Event"
             }
         ]
     },
@@ -2396,11 +1786,6 @@
                 "type": "Cantina",
                 "level": "8-A",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_IG90_NAME",
-                "name": "Seeing Red Special Marquee Event"
             }
         ]
     },
@@ -2424,11 +1809,6 @@
         "defId": "IMPERIALPROBEDROID",
         "locations": [
             {
-                "type": "Galactic Bounty Event",
-                "locId": "EVENT_GALACTIC_BOUNTY_01_NAME_V2",
-                "name": "Galactic Bounties I Special Event"
-            },
-            {
                 "type": "Guild Activity Store",
                 "cost": "1250 Mk II Raid Tokens/5"
             },
@@ -2446,11 +1826,6 @@
         "name": "Imperial Super Commando",
         "defId": "IMPERIALSUPERCOMMANDO",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EMPIRE_NAME_V3",
-                "name": "Military Might Assault Battles"
-            },
             {
                 "type": "Guild Events Store",
                 "cost": "400 Mk I Guild Event Tokens/10"
@@ -2470,24 +1845,13 @@
                 "type": "Hard Modes (D)",
                 "level": "4-C",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_INQUISITORBARRISS_NAME",
-                "name": "From Light To Shadow Special Marquee Event"
             }
         ]
     },
     {
         "name": "Jabba the Hutt",
         "defId": "JABBATHEHUTT",
-        "locations": [
-            {
-                "type": "Galactic Ascension",
-                "locId": "EVENT_JABBA_GALACTICLEGEND_NAME",
-                "name": "Greetings, Exalted One Galactic Ascension"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Jango Fett",
@@ -2538,23 +1902,12 @@
     {
         "name": "Jaxxon",
         "defId": "JAXXON",
-        "locations": [
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_JAXXON_NAME_V2",
-                "name": "Action Jaxxon Special Marquee Event"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Jedi Consular",
         "defId": "JEDIKNIGHTCONSULAR",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_JEDI_NAME",
-                "name": "Places Of Power Assault Battles"
-            },
             {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/10"
@@ -2580,13 +1933,7 @@
     {
         "name": "Jedi Knight Cal Kestis",
         "defId": "JEDIKNIGHTCAL",
-        "locations": [
-            {
-                "type": "Hero's Journey",
-                "locId": "EVENT_JOURNEY_JEDIKNIGHTCAL_NAME",
-                "name": "Jedi Knight Cal Kestis"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Jedi Knight Guardian",
@@ -2601,46 +1948,22 @@
     {
         "name": "Jedi Knight Luke Skywalker",
         "defId": "JEDIKNIGHTLUKE",
-        "locations": [
-            {
-                "type": "Hero's Journey",
-                "locId": "EVENT_JOURNEY_JEDIKNIGHTLUKE_NAME",
-                "name": "Luke Skywalker The Journey Continues"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Jedi Knight Revan",
         "defId": "JEDIKNIGHTREVAN",
-        "locations": [
-            {
-                "type": "Hero's Journey",
-                "locId": "JEDIKNIGHTREVAN_GUIDE_DETAILS_TITLE",
-                "name": "Legend Of The Old Republic"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Jedi Master Kenobi",
         "defId": "JEDIMASTERKENOBI",
-        "locations": [
-            {
-                "type": "Galactic Ascension",
-                "locId": "EVENT_KENOBI_GALACTICLEGEND_NAME",
-                "name": "What Must Be Done Galactic Ascension"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Jedi Master Luke Skywalker",
         "defId": "GRANDMASTERLUKE",
-        "locations": [
-            {
-                "type": "Galactic Ascension",
-                "locId": "NODE_CAMPAIGN_EVENT_LUKE_GALACTICLEGEND_NAME",
-                "name": "The Journey's End"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Jedi Master Mace Windu",
@@ -2650,13 +1973,7 @@
     {
         "name": "Jocasta Nu",
         "defId": "JOCASTANU",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Jolee Bindo",
@@ -2679,25 +1996,20 @@
         "defId": "JYNERSO",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
-            {
                 "type": "Guild Activity Store",
                 "cost": "450 Guild Tokens/10\n200 Mk I Raid Tokens/10"
             }
         ]
     },
     {
+        "name": "Jyn Erso (Undercover)",
+        "defId": "JYNERSOUNDERCOVER",
+        "locations": []
+    },
+    {
         "name": "K-2SO",
         "defId": "K2SO",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Galactic War Store",
                 "cost": "400 Galactic War Tokens/10"
@@ -2712,16 +2024,6 @@
         "name": "Kanan Jarrus",
         "defId": "KANANJARRUSS3",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_INQUISITOR_NAME",
-                "name": "Fanatical Devotion Assault Battles"
-            },
             {
                 "type": "Cantina",
                 "level": "2-B",
@@ -2745,11 +2047,6 @@
                 "type": "Hard Modes (D)",
                 "level": "2-E",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_KELLERANBEQ_NAME",
-                "name": "Jedi Temple Challenge Marquee Event"
             }
         ]
     },
@@ -2768,11 +2065,6 @@
         "defId": "KITFISTO",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_INQUISITOR_NAME",
-                "name": "Fanatical Devotion Assault Battles"
-            },
-            {
                 "type": "Guild Activity Store",
                 "cost": "450 Guild Tokens/10\n200 Mk I Raid Tokens/10"
             }
@@ -2786,11 +2078,6 @@
                 "type": "Hard Modes (L)",
                 "level": "1-D",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_KIX_NAME",
-                "name": "Trouble On The Horizon Iii Special Marquee Event"
             }
         ]
     },
@@ -2801,11 +2088,6 @@
             {
                 "type": "Hard Modes (L)",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_KLEYA_NAME",
-                "name": "The Gallery Of Secrets Special Marquee Event"
             }
         ]
     },
@@ -2839,11 +2121,6 @@
                 "type": "Cantina",
                 "level": "8-F",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_KXSECURITYDROID_NAME",
-                "name": "Still Resisting? Special Marquee Event"
             }
         ]
     },
@@ -2855,11 +2132,6 @@
                 "type": "Hard Modes (Fleet)",
                 "level": "2-E",
                 "locId": "HARD_FLEET"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_KYLEKATARN_NAME",
-                "name": "Dark Forces Marquee Event"
             }
         ]
     },
@@ -2910,11 +2182,6 @@
         "defId": "ADMINISTRATORLANDO",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
-            {
                 "type": "Cantina",
                 "level": "1-E",
                 "locId": "CANTINA"
@@ -2933,23 +2200,12 @@
     {
         "name": "Leia Organa",
         "defId": "GLLEIA",
-        "locations": [
-            {
-                "type": "Galactic Ascension",
-                "locId": "EVENT_GLLEIA_GALACTICLEGEND_NAME",
-                "name": "Rebel With A Cause Galactic Ascension"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Lobot",
         "defId": "LOBOT",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Cantina",
                 "level": "1-E",
@@ -2962,41 +2218,20 @@
         "defId": "LOGRAY",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EWOK_NAMEV2",
-                "name": "Forest Moon Assault Battles"
-            },
-            {
                 "type": "Guild Activity Store",
                 "cost": "450 Guild Tokens/10\n200 Mk I Raid Tokens/10"
-            },
-            {
-                "type": "Heroic Event",
-                "locId": "EVENT_HEROIC_ATST_NAME",
-                "name": "Endor Escalation Heroic Battle"
             }
         ]
     },
     {
         "name": "Lord Vader",
         "defId": "LORDVADER",
-        "locations": [
-            {
-                "type": "Galactic Ascension",
-                "locId": "EVENT_LORDVADER_GALACTICLEGEND_NAME_V3",
-                "name": "Hero's Fall Galactic Ascension"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Luke Skywalker (Farmboy)",
         "defId": "LUKESKYWALKER",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Cantina",
                 "level": "1-B",
@@ -3017,11 +2252,6 @@
         "defId": "LUMINARAUNDULI",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_INQUISITOR_NAME",
-                "name": "Fanatical Devotion Assault Battles"
-            },
-            {
                 "type": "Galactic War Store",
                 "cost": "400 Galactic War Tokens/10"
             }
@@ -3030,28 +2260,12 @@
     {
         "name": "Luthen Rael",
         "defId": "LUTHENRAEL",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Mace Windu",
         "defId": "MACEWINDU",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_INQUISITOR_NAME",
-                "name": "Fanatical Devotion Assault Battles"
-            },
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_JEDI_NAME",
-                "name": "Places Of Power Assault Battles"
-            },
             {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/10"
@@ -3072,11 +2286,6 @@
         "defId": "MAGMATROOPER",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EMPIRE_NAME_V3",
-                "name": "Military Might Assault Battles"
-            },
-            {
                 "type": "Galactic War Store",
                 "cost": "400 Galactic War Tokens/10"
             },
@@ -3093,11 +2302,6 @@
             {
                 "type": "Hard Modes (L)",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_MAJORPARTAGAZ_NAME",
-                "name": "The Doctrine Of Precision Special Marquee Event"
             }
         ]
     },
@@ -3106,9 +2310,9 @@
         "defId": "MARAJADESKYWALKER",
         "locations": [
             {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_MARAJADESKYWALKER_NAME",
-                "name": "The Last Command Special Marquee Event"
+                "type": "Hard Modes (Fleet)",
+                "level": "5-A",
+                "locId": "HARD_FLEET"
             }
         ]
     },
@@ -3120,11 +2324,6 @@
                 "type": "Hard Modes (L)",
                 "level": "6-D",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_MARAJADE_NAME",
-                "name": "By The Emperor's Hand Marquee Event"
             }
         ]
     },
@@ -3136,11 +2335,6 @@
                 "type": "Hard Modes (L)",
                 "level": "8-A",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_MARROK_NAME",
-                "name": "Lightsaber For Hire Ii  Special Marquee Event"
             }
         ]
     },
@@ -3152,11 +2346,6 @@
                 "type": "Cantina",
                 "level": "4-F",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_MASTERQUIGON_NAME",
-                "name": "All The Queen's Men Ii Special Marquee Event"
             }
         ]
     },
@@ -3167,11 +2356,6 @@
             {
                 "type": "Guild Events Store",
                 "cost": "1750 Mk III Guild Event Tokens/5"
-            },
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
             }
         ]
     },
@@ -3183,13 +2367,7 @@
     {
         "name": "Maz Kanata",
         "defId": "MAZKANATA",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Mercenary Guard Droid (B1)",
@@ -3204,11 +2382,6 @@
                 "type": "Hard Modes (Fleet)",
                 "level": "1-C",
                 "locId": "HARD_FLEET"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_MERRIN_NAME",
-                "name": "Stories Of Survival Iii Marquee Event"
             }
         ]
     },
@@ -3241,11 +2414,6 @@
                 "type": "Hard Modes (L)",
                 "level": "2-D",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_MOFFGIDEONS1_NAME",
-                "name": "Tales From The Outer Rim Iv Marquee Event"
             }
         ]
     },
@@ -3257,11 +2425,6 @@
                 "type": "Hard Modes (L)",
                 "level": "5-E",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_MONMOTHMA_NAME",
-                "name": "Alliance Chancellor Marquee Event"
             }
         ]
     },
@@ -3273,13 +2436,13 @@
                 "type": "Cantina",
                 "level": "7-B",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_MORGANELSBETH_NAME",
-                "name": "Veil Of Shadows I  Special Marquee Event"
             }
         ]
+    },
+    {
+        "name": "Moroff",
+        "defId": "MOROFF",
+        "locations": []
     },
     {
         "name": "Mother Talzin",
@@ -3289,11 +2452,6 @@
                 "type": "Hard Modes (L)",
                 "level": "8-A",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Heroic Event",
-                "locId": "EVENT_DEFENSE_OF_DATHOMIR_NAME",
-                "name": "Defense Of Dathomir Special Event"
             }
         ]
     },
@@ -3305,11 +2463,6 @@
                 "type": "Hard Modes (D)",
                 "level": "8-C",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_NIGHTTROOPER_NAME",
-                "name": "Undying Legion I Special Marquee Event"
             }
         ]
     },
@@ -3336,24 +2489,12 @@
     {
         "name": "Nightsister Spirit",
         "defId": "NIGHTSISTERSPIRIT",
-        "locations": [
-            {
-                "type": "Special Event",
-                "locId": "EVENT_HOLIDAY_GHOSTS_OF_DATHOMIR_NAME",
-                "name": "Ghosts Of Dathomir Special Event"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Nightsister Zombie",
         "defId": "NIGHTSISTERZOMBIE",
-        "locations": [
-            {
-                "type": "Special Event",
-                "locId": "EVENT_HOLIDAY_GHOSTS_OF_DATHOMIR_NAME",
-                "name": "Ghosts Of Dathomir Special Event"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Ninth Sister",
@@ -3363,11 +2504,6 @@
                 "type": "Hard Modes (L)",
                 "level": "3-D",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_NINTHSISTER_NAME",
-                "name": "Ruthless Efficiency Ii  Marquee Event"
             }
         ]
     },
@@ -3375,11 +2511,6 @@
         "name": "Nute Gunray",
         "defId": "NUTEGUNRAY",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_SEPARATIST_NAME",
-                "name": "Ground War Assault Battles"
-            },
             {
                 "type": "Squad Arena Store",
                 "cost": "400 Squad Arena Tokens/10"
@@ -3390,11 +2521,6 @@
         "name": "Obi-Wan Kenobi (Old Ben)",
         "defId": "OLDBENKENOBI",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Cantina",
                 "level": "1-C",
@@ -3424,13 +2550,7 @@
     {
         "name": "Omega",
         "defId": "BADBATCHOMEGA",
-        "locations": [
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_BADBATCHOMEGA_NAME",
-                "name": "Clone Force 99 V Marquee Event"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Omega (Fugitive)",
@@ -3440,11 +2560,6 @@
                 "type": "Hard Modes (D)",
                 "level": "3-D",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_OMEGAS3_NAME",
-                "name": "The Cavalry Has Arrived I Special Marquee Event"
             }
         ]
     },
@@ -3456,11 +2571,6 @@
                 "type": "Cantina",
                 "level": "3-D",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_PADAWANOBIWAN_NAME",
-                "name": "All The Queen's Men I Special Marquee Event"
             }
         ]
     },
@@ -3472,24 +2582,13 @@
                 "type": "Hard Modes (D)",
                 "level": "6-E",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_PADAWANSABINE_NAME",
-                "name": "Lost And Found I Special Marquee Event"
             }
         ]
     },
     {
         "name": "Padmé Amidala",
         "defId": "PADMEAMIDALA",
-        "locations": [
-            {
-                "type": "Legendary Event",
-                "locId": "PADMEAMIDALA_GUIDE_DETAILS_TITLE",
-                "name": "Aggressive Negotiations"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Pao",
@@ -3498,11 +2597,6 @@
             {
                 "type": "Cantina Store",
                 "cost": "400 Cantina Tokens/10"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_ROGUEONESHIP_NAME",
-                "name": "The Spark Of Scarif Special Marquee Event"
             }
         ]
     },
@@ -3511,23 +2605,8 @@
         "defId": "PAPLOO",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EWOK_NAMEV2",
-                "name": "Forest Moon Assault Battles"
-            },
-            {
-                "type": "Galactic Bounty Event",
-                "locId": "EVENT_GALACTIC_BOUNTY_01_NAME_V2",
-                "name": "Galactic Bounties I Special Event"
-            },
-            {
                 "type": "Guild Activity Store",
                 "cost": "450 Guild Tokens/10\n200 Mk I Raid Tokens/10"
-            },
-            {
-                "type": "Heroic Event",
-                "locId": "EVENT_HEROIC_ATST_NAME",
-                "name": "Endor Escalation Heroic Battle"
             }
         ]
     },
@@ -3539,34 +2618,18 @@
                 "type": "Hard Modes (L)",
                 "level": "4-A",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_PAZVIZSLA_NAME",
-                "name": "Defender Of The Creed Marquee Event"
             }
         ]
     },
     {
         "name": "Pirate King Hondo Ohnaka",
         "defId": "GLHONDO",
-        "locations": [
-            {
-                "type": "Galactic Ascension",
-                "locId": "EVENT_GLHONDO_GALACTICLEGEND_NAME",
-                "name": "Tales Of The Pirate King Galactic Ascension"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Plo Koon",
         "defId": "PLOKOON",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_JEDI_NAME",
-                "name": "Places Of Power Assault Battles"
-            },
             {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/10"
@@ -3597,11 +2660,6 @@
         "defId": "POGGLETHELESSER",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_SEPARATIST_NAME",
-                "name": "Ground War Assault Battles"
-            },
-            {
                 "type": "Galactic War Store",
                 "cost": "400 Galactic War Tokens/10"
             },
@@ -3620,11 +2678,6 @@
                 "type": "Hard Modes (L)",
                 "level": "5-C",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_PRINCESSKNEESAA_NAME",
-                "name": "Spirits From The Forest Moon Marquee Event"
             }
         ]
     },
@@ -3632,11 +2685,6 @@
         "name": "Princess Leia",
         "defId": "PRINCESSLEIA",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Guild Events Store",
                 "cost": "400 Mk I Guild Event Tokens/10"
@@ -3660,24 +2708,13 @@
                 "type": "Cantina",
                 "level": "3-B",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Galactic Bounty Event",
-                "locId": "EVENT_GALACTIC_BOUNTY_01_NAME_V2",
-                "name": "Galactic Bounties I Special Event"
             }
         ]
     },
     {
         "name": "Queen Amidala",
         "defId": "QUEENAMIDALA",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Qui-Gon Jinn",
@@ -3697,24 +2734,13 @@
                 "type": "Hard Modes (Fleet)",
                 "level": "3-D",
                 "locId": "HARD_FLEET"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_QUIGGOLD_NAME",
-                "name": "Trouble On The Horizon Ii Special Marquee Event"
             }
         ]
     },
     {
         "name": "R2-D2",
         "defId": "R2D2_LEGENDARY",
-        "locations": [
-            {
-                "type": "Legendary Event",
-                "locId": "R2D2_LEGENDARY_GUIDE_DETAILS_TITLE",
-                "name": "Daring Droid"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "R5-D4",
@@ -3723,11 +2749,6 @@
             {
                 "type": "Hard Modes (L)",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_R5D4_NAME",
-                "name": "Red, Let's Go! Special Marquee Event"
             }
         ]
     },
@@ -3750,11 +2771,6 @@
                 "type": "Hard Modes (D)",
                 "level": "9-D",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_SCORCH_NAME",
-                "name": "Executing Orders Iv Special Marquee Event"
             }
         ]
     },
@@ -3762,16 +2778,6 @@
         "name": "Rebel Officer Leia Organa",
         "defId": "HOTHLEIA",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
-            {
-                "type": "Galactic Bounty Event",
-                "locId": "EVENT_GALACTIC_BOUNTY_01_NAME_V2",
-                "name": "Galactic Bounties I Special Event"
-            },
             {
                 "type": "Guild Activity Store",
                 "cost": "1250 Mk II Raid Tokens/5"
@@ -3794,11 +2800,6 @@
                 "type": "Hard Modes (L)",
                 "level": "8-C",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_EPIXFINN_NAME",
-                "name": "Heroes Of The Resistance Marquee Event"
             }
         ]
     },
@@ -3810,11 +2811,6 @@
                 "type": "Hard Modes (L)",
                 "level": "6-B",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_EPIXPOE_NAME",
-                "name": "Heroes Of The Resistance Ii Marquee Event"
             }
         ]
     },
@@ -3850,35 +2846,17 @@
     {
         "name": "Rey",
         "defId": "GLREY",
-        "locations": [
-            {
-                "type": "Galactic Ascension",
-                "locId": "EVENT_REY_GALACTICLEGEND_NAME",
-                "name": "Heir To The Light Side Galactic Ascension"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Rey (Dark Side Vision)",
         "defId": "DARKREY",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Rey (Jedi Training)",
         "defId": "REYJEDITRAINING",
-        "locations": [
-            {
-                "type": "Hero's Journey",
-                "locId": "EVENT_HERO_SCAVENGERREY_NAME",
-                "name": "Rey Hero's Journey"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Rey (Scavenger)",
@@ -3921,11 +2899,6 @@
         "defId": "ROYALGUARD",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EMPIRE_NAME_V3",
-                "name": "Military Might Assault Battles"
-            },
-            {
                 "type": "Guild Events Store",
                 "cost": "400 Mk I Guild Event Tokens/10"
             },
@@ -3941,11 +2914,6 @@
         "defId": "SABINEWRENS3",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
-            {
                 "type": "Hard Modes (D)",
                 "level": "1-A",
                 "locId": "HARD_DARK"
@@ -3960,11 +2928,6 @@
                 "type": "Cantina",
                 "level": "2-C",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_SANASTARROS_NAME",
-                "name": "Partner In Crime Marquee Event"
             }
         ]
     },
@@ -3991,11 +2954,6 @@
                 "type": "Hard Modes (L)",
                 "level": "4-B",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_SAWGERRERA_NAME",
-                "name": "Stories Of Survival V Marquee Event"
             }
         ]
     },
@@ -4003,11 +2961,6 @@
         "name": "Scarif Rebel Pathfinder",
         "defId": "SCARIFREBEL",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/10"
@@ -4030,11 +2983,6 @@
                 "type": "Hard Modes (Fleet)",
                 "level": "5-C",
                 "locId": "HARD_FLEET"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_SCOUTTROOPER_NAME",
-                "name": "Eyes Of The Emperor Marquee Event"
             }
         ]
     },
@@ -4046,13 +2994,13 @@
                 "type": "Hard Modes (D)",
                 "level": "4-C",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_SECONDSISTER_NAME",
-                "name": "Ruthless Efficiency I Marquee Event"
             }
         ]
+    },
+    {
+        "name": "Sergeant Melshi",
+        "defId": "SERGEANTMELSHI",
+        "locations": []
     },
     {
         "name": "Seventh Sister",
@@ -4062,11 +3010,6 @@
                 "type": "Hard Modes (D)",
                 "level": "4-E",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_SEVENTHSISTER_NAME",
-                "name": "Ruthless Efficiency Iii  Marquee Event"
             }
         ]
     },
@@ -4075,19 +3018,9 @@
         "defId": "SHAAKTI",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_INQUISITOR_NAME",
-                "name": "Fanatical Devotion Assault Battles"
-            },
-            {
                 "type": "Hard Modes (Fleet)",
                 "level": "5-A",
                 "locId": "HARD_FLEET"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_SHAAKTI_NAME",
-                "name": "Clone Training Marquee Event"
             }
         ]
     },
@@ -4099,11 +3032,6 @@
                 "type": "Hard Modes (D)",
                 "level": "9-C",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_SHINHATI_NAME",
-                "name": "Lightsaber For Hire I  Special Marquee Event"
             }
         ]
     },
@@ -4111,11 +3039,6 @@
         "name": "Shoretrooper",
         "defId": "SHORETROOPER",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EMPIRE_NAME_V3",
-                "name": "Military Might Assault Battles"
-            },
             {
                 "type": "Hard Modes (L)",
                 "level": "9-B",
@@ -4127,11 +3050,6 @@
         "name": "Sith Assassin",
         "defId": "SITHASSASSIN",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_DARKSIDE_NAME",
-                "name": "Secrets And Shadows Assault Battle"
-            },
             {
                 "type": "Cantina",
                 "level": "6-C",
@@ -4148,11 +3066,6 @@
         "defId": "SITHTROOPER",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_DARKSIDE_NAME",
-                "name": "Secrets And Shadows Assault Battle"
-            },
-            {
                 "type": "Cantina",
                 "level": "8-B",
                 "locId": "CANTINA"
@@ -4162,13 +3075,7 @@
     {
         "name": "Sith Eternal Emperor",
         "defId": "SITHPALPATINE",
-        "locations": [
-            {
-                "type": "Galactic Ascension",
-                "locId": "NODE_CAMPAIGN_EVENT_SITHETERNALEMPEROR_GALACTICLEGEND_NAME",
-                "name": "The Final Order"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Sith Marauder",
@@ -4189,11 +3096,6 @@
                 "type": "Hard Modes (L)",
                 "level": "2-B",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_FOSITHTROOPER_NAME",
-                "name": "Emperor's Elite Marquee Event"
             }
         ]
     },
@@ -4205,34 +3107,18 @@
                 "type": "Hard Modes (L)",
                 "level": "3-B",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_UNDERCOVERLANDO_NAME",
-                "name": "Guard Duty Marquee Event"
             }
         ]
     },
     {
         "name": "SM-33",
         "defId": "SM33",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Snowtrooper",
         "defId": "SNOWTROOPER",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EMPIRE_NAME_V3",
-                "name": "Military Might Assault Battles"
-            },
             {
                 "type": "Guild Activity Store",
                 "cost": "450 Guild Tokens/10\n200 Mk I Raid Tokens/10"
@@ -4251,11 +3137,6 @@
                 "type": "Hard Modes (Fleet)",
                 "level": "5-D",
                 "locId": "HARD_FLEET"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_REMNANTSNOWCOMMANDER_NAME",
-                "name": "Imperial Vanguard Special Marquee Event"
             }
         ]
     },
@@ -4267,45 +3148,23 @@
                 "type": "Cantina",
                 "level": "7-F",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_STAP_NAME",
-                "name": "Repulsorcraft Reconnaissance Marquee Event"
             }
         ]
     },
     {
         "name": "Starkiller",
         "defId": "STARKILLER",
-        "locations": [
-            {
-                "type": "Legendary Event",
-                "locId": "STARKILLER_JOURNEY_GUIDE_EVENT_TITLE_V2",
-                "name": "The Force Unleashed"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Starkiller (Luke Concept)",
         "defId": "LUKESTARKILLER",
-        "locations": [
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_LUKESTARKILLER_NAME",
-                "name": "Ancient Reckoning Special Marquee Event"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Stormtrooper",
         "defId": "STORMTROOPER",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EMPIRE_NAME_V3",
-                "name": "Military Might Assault Battles"
-            },
             {
                 "type": "Cantina Store",
                 "cost": "400 Cantina Tokens/10"
@@ -4319,23 +3178,12 @@
     {
         "name": "Stormtrooper (Concept)",
         "defId": "STORMTROOPERCONCEPT",
-        "locations": [
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_STORMTROOPERCONCEPT_NAME",
-                "name": "Blade And Bastion Special Marquee Event"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Stormtrooper Han",
         "defId": "STORMTROOPERHAN",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Cantina",
                 "level": "2-A",
@@ -4359,11 +3207,6 @@
                 "type": "Hard Modes (D)",
                 "level": "9-A",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_STORMTROOPERLUKE_NAME",
-                "name": "Situation Normal Special Marquee Event"
             }
         ]
     },
@@ -4371,11 +3214,6 @@
         "name": "Sun Fac",
         "defId": "SUNFAC",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_SEPARATIST_NAME",
-                "name": "Ground War Assault Battles"
-            },
             {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/10"
@@ -4389,13 +3227,7 @@
     {
         "name": "Supreme Leader Kylo Ren",
         "defId": "SUPREMELEADERKYLOREN",
-        "locations": [
-            {
-                "type": "Galactic Ascension",
-                "locId": "EVENT_KYLOREN_GALACTICLEGEND_NAME",
-                "name": "Heir To The Dark Side Galactic Ascension"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "T3-M4",
@@ -4431,24 +3263,13 @@
                 "type": "Hard Modes (D)",
                 "level": "4-D",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_TARFFUL_NAME",
-                "name": "Stories Of Survival Iv Marquee Event"
             }
         ]
     },
     {
         "name": "Taron Malicos",
         "defId": "TARONMALICOS",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Tech",
@@ -4458,11 +3279,6 @@
                 "type": "Hard Modes (L)",
                 "level": "5-F",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_BADBATCHTECH_NAME",
-                "name": "Clone Force 99 Ii Marquee Event"
             }
         ]
     },
@@ -4471,18 +3287,8 @@
         "defId": "TEEBO",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EWOK_NAMEV2",
-                "name": "Forest Moon Assault Battles"
-            },
-            {
                 "type": "Galactic War Store",
                 "cost": "400 Galactic War Tokens/10"
-            },
-            {
-                "type": "Heroic Event",
-                "locId": "EVENT_HEROIC_ATST_NAME",
-                "name": "Endor Escalation Heroic Battle"
             }
         ]
     },
@@ -4494,11 +3300,6 @@
                 "type": "Hard Modes (Fleet)",
                 "level": "3-B",
                 "locId": "HARD_FLEET"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_VANGUARDTEMPLEGUARD_NAME",
-                "name": "Twilight Of The Jedi I Special Marquee Event"
             }
         ]
     },
@@ -4510,11 +3311,6 @@
                 "type": "Hard Modes (L)",
                 "level": "9-C",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_ARMORER_NAME",
-                "name": "Way Of The Mandalore Marquee Event"
             }
         ]
     },
@@ -4526,46 +3322,28 @@
                 "type": "Hard Modes (D)",
                 "level": "3-C",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_THEMANDALORIAN_NAME",
-                "name": "Tales From The Outer Rim Iii Marquee Event"
             }
         ]
     },
     {
         "name": "The Mandalorian (Beskar Armor)",
         "defId": "THEMANDALORIANBESKARARMOR",
-        "locations": [
-            {
-                "type": "Hero's Journey",
-                "locId": "THEMANDALORIANBESKARARMOR_GUIDE_DETAILS_TITLE",
-                "name": "The Mandalorian (Beskar Armor)"
-            }
-        ]
+        "locations": []
+    },
+    {
+        "name": "The Mandalorian and Grogu",
+        "defId": "GLMANDOGROGU",
+        "locations": []
     },
     {
         "name": "The Ronin",
         "defId": "THERONIN",
-        "locations": [
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_THERONIN_NAME",
-                "name": "The Wanderer's Blade Special Marquee Event"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "The Stranger",
         "defId": "STRANGER",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Third Sister",
@@ -4580,11 +3358,6 @@
                 "type": "Hard Modes (L)",
                 "level": "7-A",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_C3POCHEWBACCA_NAME",
-                "name": "Escape From Cloud City Marquee Event"
             }
         ]
     },
@@ -4592,11 +3365,6 @@
         "name": "TIE Fighter Pilot",
         "defId": "TIEFIGHTERPILOT",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EMPIRE_NAME_V3",
-                "name": "Military Might Assault Battles"
-            },
             {
                 "type": "Cantina",
                 "level": "4-B",
@@ -4620,11 +3388,6 @@
                 "type": "Hard Modes (D)",
                 "level": "6-C",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_TUSKENCHIEFTAIN_NAME",
-                "name": "Warriors Of The Dune Sea Marquee Event"
             }
         ]
     },
@@ -4665,11 +3428,6 @@
                 "type": "Cantina",
                 "level": "2-D",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_TUSKENHUNTRESS_NAME",
-                "name": "Warriors Of The Dune Sea Ii Marquee Event"
             }
         ]
     },
@@ -4713,11 +3471,6 @@
                 "type": "Cantina",
                 "level": "3-B",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_VANE_NAME",
-                "name": "Fortune Favors The Bold Ii Special Marquee Event"
             }
         ]
     },
@@ -4728,11 +3481,6 @@
             {
                 "type": "Cantina",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_VEL_NAME",
-                "name": "The Price Of Rebellion Special Marquee Event"
             }
         ]
     },
@@ -4763,11 +3511,6 @@
         "defId": "VISASMARR",
         "locations": [
             {
-                "type": "Galactic Bounty Event",
-                "locId": "EVENT_GALACTIC_BOUNTY_01_NAME_V2",
-                "name": "Galactic Bounties I Special Event"
-            },
-            {
                 "type": "Hard Modes (D)",
                 "level": "7-B",
                 "locId": "HARD_DARK"
@@ -4781,11 +3524,6 @@
             {
                 "type": "Cantina",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Galactic Bounty Event",
-                "locId": "EVENT_GALACTIC_BOUNTY_01_NAME_V2",
-                "name": "Galactic Bounties I Special Event"
             },
             {
                 "type": "Guild Activity Store",
@@ -4812,11 +3550,6 @@
         "defId": "WEDGEANTILLES",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
-            {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/10"
             }
@@ -4830,11 +3563,6 @@
                 "type": "Hard Modes (D)",
                 "level": "8-A",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Heroic Event",
-                "locId": "EVENT_HEROIC_ATST_NAME",
-                "name": "Endor Escalation Heroic Battle"
             }
         ]
     },
@@ -4846,11 +3574,6 @@
                 "type": "Hard Modes (L)",
                 "level": "7-C",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_BADBATCHWRECKER_NAME",
-                "name": "Clone Force 99 Iii Marquee Event"
             }
         ]
     },
@@ -4862,11 +3585,6 @@
                 "type": "Hard Modes (D)",
                 "level": "6-A",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_WRECKERS3_NAME",
-                "name": "The Cavalry Has Arrived Iv Special Marquee Event"
             }
         ]
     },
@@ -4875,9 +3593,8 @@
         "defId": "YODADSV",
         "locations": [
             {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_YODADSV_NAME",
-                "name": "A Dark Reflection Special Marquee Event"
+                "type": "Hard Modes (D)",
+                "locId": "HARD_DARK"
             }
         ]
     },
@@ -4889,11 +3606,6 @@
                 "type": "Hard Modes (L)",
                 "level": "9-C",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_YODACHEWBACCA_NAME",
-                "name": "The Last Hope Special Marquee Event"
             }
         ]
     },
@@ -4950,11 +3662,6 @@
             {
                 "type": "Cantina",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_RANGERZEB_NAME",
-                "name": "Training Operations Special Marquee Event"
             }
         ]
     },
@@ -4966,11 +3673,6 @@
                 "type": "Hard Modes (D)",
                 "level": "1-C",
                 "locId": "HARD_DARK"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_ZORIIBLISS_NAME",
-                "name": "Resistance Runner Marquee Event"
             }
         ]
     },
@@ -4982,11 +3684,6 @@
                 "type": "Hard Modes (Fleet)",
                 "level": "4-B",
                 "locId": "HARD_FLEET"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_ZUCKUSS_NAME",
-                "name": "Mist Hunters Ii Special Marquee Event"
             }
         ]
     }

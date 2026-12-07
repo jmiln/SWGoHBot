@@ -8,7 +8,8 @@
         "aat": "坦克歼击",
         "rancor_challenge": "深坑（挑战）",
         "rancor": "深坑",
-        "sith_raid": "西斯三巨头"
+        "sith_raid": "西斯三巨头",
+        "droiddestruction": "曼达洛人与古古"
     },
     "cht_cn": {
         "kraytdragon": "獵殺克雷特龍",
@@ -19,7 +20,8 @@
         "aat": "肉盾擊倒",
         "rancor_challenge": "地窖（挑戰）",
         "rancor": "地窖",
-        "sith_raid": "西斯三巨頭"
+        "sith_raid": "西斯三巨頭",
+        "droiddestruction": "曼達洛人與古古"
     },
     "eng_us": {
         "kraytdragon": "KRAYT DRAGON HUNT",
@@ -30,7 +32,8 @@
         "aat": "TANK TAKEDOWN",
         "rancor_challenge": "THE PIT (CHALLENGE)",
         "rancor": "THE PIT",
-        "sith_raid": "THE SITH TRIUMVIRATE"
+        "sith_raid": "THE SITH TRIUMVIRATE",
+        "droiddestruction": "THE MANDALORIAN AND GROGU"
     },
     "fre_fr": {
         "kraytdragon": "CHASSE AU DRAGON KRAYT",
@@ -41,7 +44,8 @@
         "aat": "ASSAUT DE CHAR",
         "rancor_challenge": "LA FOSSE (DÉFI)",
         "rancor": "LA FOSSE",
-        "sith_raid": "LE TRIUMVIRAT SITH"
+        "sith_raid": "LE TRIUMVIRAT SITH",
+        "droiddestruction": "LE MANDALORIEN ET GROGU"
     },
     "ger_de": {
         "kraytdragon": "KRAYT-DRACHENJAGD",
@@ -52,19 +56,10 @@
         "aat": "TANK-TAKEDOWN",
         "rancor_challenge": "DIE GRUBE (HERAUSFOR.)",
         "rancor": "DIE GRUBE",
-        "sith_raid": "DAS SITH-TRIUMVIRAT"
+        "sith_raid": "DAS SITH-TRIUMVIRAT",
+        "droiddestruction": "DER MANDALORIANER UND GROGU"
     },
-    "ind_id": {
-        "kraytdragon": "PERBURUAN KRAYT DRAGON",
-        "naboo": "PERANG UNTUK NABOO",
-        "order66": "PERINTAH 66",
-        "speederbike": "PENGEJARAN MOTOR SPEEDER",
-        "heroic": "HEROIK",
-        "aat": "PELUMPUHAN TANK",
-        "rancor_challenge": "GUA (TANTANGAN)",
-        "rancor": "GUA",
-        "sith_raid": "TIGA SERANGKAI SITH"
-    },
+    "ind_id": {},
     "ita_it": {
         "kraytdragon": "CACCIA AL DRAGO KRAYT",
         "naboo": "BATTAGLIA PER NABOO",
@@ -74,7 +69,8 @@
         "aat": "ALL'ASSALTO DEL CARRO",
         "rancor_challenge": "LA FOSSA (SFIDA)",
         "rancor": "LA FOSSA",
-        "sith_raid": "IL TRIUMVIRATO SITH"
+        "sith_raid": "IL TRIUMVIRATO SITH",
+        "droiddestruction": "IL MANDALORIANO E GROGU"
     },
     "jpn_jp": {
         "kraytdragon": "クレイト・ドラゴン・ハント",
@@ -85,7 +81,8 @@
         "aat": "タンク排除",
         "rancor_challenge": "ピット(チャレンジ)",
         "rancor": "ピット",
-        "sith_raid": "シス三頭政治"
+        "sith_raid": "シス三頭政治",
+        "droiddestruction": "マンダロリアン&グローグー"
     },
     "kor_kr": {
         "kraytdragon": "크레이트 드래곤 사냥",
@@ -96,7 +93,8 @@
         "aat": "탱크 테이크다운",
         "rancor_challenge": "핏 (챌린지)",
         "rancor": "구덩이",
-        "sith_raid": "시스 삼인방"
+        "sith_raid": "시스 삼인방",
+        "droiddestruction": "만달로리안&그로구"
     },
     "por_br": {
         "kraytdragon": "CAÇADA AO DRAGÃO KRAYT",
@@ -107,7 +105,8 @@
         "aat": "ELIMINAÇÃO DE TANQUE",
         "rancor_challenge": "O FOSSO (DESAFIO)",
         "rancor": "O FOSSO",
-        "sith_raid": "O TRIUNVIRATO SITH"
+        "sith_raid": "O TRIUNVIRATO SITH",
+        "droiddestruction": "O MANDALORIANO E GROGU"
     },
     "rus_ru": {
         "kraytdragon": "ОХОТА НА КРАЙТ-ДРАКОНА",
@@ -118,7 +117,8 @@
         "aat": "УНИЧТОЖЕНИЕ ТАНКА",
         "rancor_challenge": "ЯМА (ИСПЫТАНИЕ)",
         "rancor": "ЯМА",
-        "sith_raid": "ТРИУМВИРАТ СИТХОВ"
+        "sith_raid": "ТРИУМВИРАТ СИТХОВ",
+        "droiddestruction": "МАНДАЛОРЕЦ И ГРОГУ"
     },
     "spa_xm": {
         "kraytdragon": "CACERÍA DEL DRAGÓN KRAYT",
@@ -129,19 +129,10 @@
         "aat": "DERRIBO DE TANQUE",
         "rancor_challenge": "EL FOSO (DESAFÍO)",
         "rancor": "EL FOSO",
-        "sith_raid": "EL TRIUNVIRATO SITH"
+        "sith_raid": "EL TRIUNVIRATO SITH",
+        "droiddestruction": "EL MANDALORIANO Y GROGU"
     },
-    "tha_th": {
-        "kraytdragon": "ล่ามังกรไครท์",
-        "naboo": "สงครามแห่งนาบู",
-        "order66": "คำสั่งที่ 66",
-        "speederbike": "ไล่ล่าสปีดเดอร์ไบค์",
-        "heroic": "โหมดฮีโร่",
-        "aat": "แทงค์บรรลัยกัลป์",
-        "rancor_challenge": "อุโมงค์มรณะ (ภารกิจท้าทาย)",
-        "rancor": "หลุมลึก",
-        "sith_raid": "ไตรภาคีแห่งซิธ"
-    },
+    "tha_th": {},
     "tur_tr": {
         "kraytdragon": "KRAYT DRAGON AVI",
         "naboo": "NABOO SAVAŞI",
@@ -151,6 +142,7 @@
         "aat": "TANK PARÇALAMA",
         "rancor_challenge": "ÇUKUR (GÖREV)",
         "rancor": "ÇUKUR",
-        "sith_raid": "SITH ÜÇLÜ YÖNETİMİ"
+        "sith_raid": "SITH ÜÇLÜ YÖNETİMİ",
+        "droiddestruction": "MANDALORLU VE GROGU"
     }
 }

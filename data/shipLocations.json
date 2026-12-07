@@ -4,11 +4,6 @@
         "defId": "JEDISTARFIGHTERAHSOKATANO",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_JEDI_NAME",
-                "name": "Places Of Power Assault Battles"
-            },
-            {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/4"
             },
@@ -49,11 +44,6 @@
         "defId": "XWINGRED3",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
-            {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/4"
             },
@@ -67,11 +57,6 @@
         "name": "Bistan's U-wing",
         "defId": "UWINGSCARIF",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/4"
@@ -95,11 +80,6 @@
                 "type": "Hard Modes (L)",
                 "level": "7-C",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_YWINGCLONEWARS_NAME",
-                "name": "Republic Stalwart Marquee Event"
             }
         ]
     },
@@ -107,11 +87,6 @@
         "name": "Cassian's U-wing",
         "defId": "UWINGROGUEONE",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Cantina Store",
                 "cost": "400 Cantina Tokens/4"
@@ -125,23 +100,12 @@
     {
         "name": "Chimaera",
         "defId": "CAPITALCHIMAERA",
-        "locations": [
-            {
-                "type": "Legendary Event",
-                "locId": "CAPITALCHIMAERA_GUIDE_DETAILS_TITLE",
-                "name": "Imperial Chimaera"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Clone Sergeant's ARC-170",
         "defId": "ARC170CLONESERGEANT",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_JEDI_NAME",
-                "name": "Places Of Power Assault Battles"
-            },
             {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/4"
@@ -229,11 +193,6 @@
         "defId": "TIEFIGHTERFIRSTORDER",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_DARKSIDE_NAME",
-                "name": "Secrets And Shadows Assault Battle"
-            },
-            {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/4"
             },
@@ -250,23 +209,12 @@
     {
         "name": "Fury-class Interceptor",
         "defId": "FURYCLASSINTERCEPTOR",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Gauntlet Starfighter",
         "defId": "GAUNTLETSTARFIGHTER",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EMPIRE_NAME_V3",
-                "name": "Military Might Assault Battles"
-            },
             {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/4"
@@ -286,11 +234,6 @@
         "name": "Geonosian Soldier's Starfighter",
         "defId": "GEONOSIANSTARFIGHTER2",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_SEPARATIST_NAME",
-                "name": "Ground War Assault Battles"
-            },
             {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/4"
@@ -315,11 +258,6 @@
         "defId": "GEONOSIANSTARFIGHTER3",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_SEPARATIST_NAME",
-                "name": "Ground War Assault Battles"
-            },
-            {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/4"
             },
@@ -338,11 +276,6 @@
         "defId": "GHOST",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
-            {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/4"
             },
@@ -360,13 +293,7 @@
     {
         "name": "Han's Millennium Falcon",
         "defId": "MILLENNIUMFALCON",
-        "locations": [
-            {
-                "type": "Legendary Event",
-                "locId": "MILLENNIUMFALCON_GUIDE_DETAILS_TITLE",
-                "name": "Flight Of The Falcon"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Home One",
@@ -422,11 +349,6 @@
         "defId": "TIEFIGHTERIMPERIAL",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EMPIRE_NAME_V3",
-                "name": "Military Might Assault Battles"
-            },
-            {
                 "type": "Cantina",
                 "level": "4-B",
                 "locId": "CANTINA"
@@ -450,11 +372,6 @@
         "defId": "JEDISTARFIGHTERCONSULAR",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_JEDI_NAME",
-                "name": "Places Of Power Assault Battles"
-            },
-            {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/4"
             },
@@ -477,11 +394,6 @@
         "name": "Kylo Ren's Command Shuttle",
         "defId": "COMMANDSHUTTLE",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_DARKSIDE_NAME",
-                "name": "Secrets And Shadows Assault Battle"
-            },
             {
                 "type": "Cantina",
                 "level": "4-C",
@@ -574,11 +486,6 @@
         "defId": "PHANTOM2",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
-            {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/4"
             },
@@ -597,11 +504,6 @@
         "name": "Plo Koon's Jedi Starfighter",
         "defId": "BLADEOFDORIN",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_JEDI_NAME",
-                "name": "Places Of Power Assault Battles"
-            },
             {
                 "type": "Cantina",
                 "level": "7-F",
@@ -653,11 +555,6 @@
                 "type": "Hard Modes (Fleet)",
                 "level": "5-F",
                 "locId": "HARD_FLEET"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_PUNISHINGONE_NAME",
-                "name": "Punishing Pursuit Special Marquee Event"
             }
         ]
     },
@@ -688,11 +585,6 @@
             {
                 "type": "Guild Events Store",
                 "cost": "1750 Mk III Guild Event Tokens/5"
-            },
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
             }
         ]
     },
@@ -704,11 +596,6 @@
                 "type": "Cantina",
                 "level": "6-F",
                 "locId": "CANTINA"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_BWINGREBEL_NAME",
-                "name": "Sky Saber Special Marquee Event"
             }
         ]
     },
@@ -751,11 +638,6 @@
         "defId": "ARC170REX",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_JEDI_NAME",
-                "name": "Places Of Power Assault Battles"
-            },
-            {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/4"
             },
@@ -784,11 +666,6 @@
                 "type": "Hard Modes (L)",
                 "level": "7-B",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_ROGUEONESHIP_NAME",
-                "name": "The Spark Of Scarif Special Marquee Event"
             }
         ]
     },
@@ -796,11 +673,6 @@
         "name": "Scimitar",
         "defId": "SITHINFILTRATOR",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_DARKSIDE_NAME",
-                "name": "Secrets And Shadows Assault Battle"
-            },
             {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/4"
@@ -819,13 +691,7 @@
     {
         "name": "Scythe",
         "defId": "SCYTHE",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Sith Fighter",
@@ -858,11 +724,6 @@
         "defId": "GEONOSIANSTARFIGHTER1",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_SEPARATIST_NAME",
-                "name": "Ground War Assault Battles"
-            },
-            {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/4"
             },
@@ -885,16 +746,6 @@
         "name": "TIE Advanced x1",
         "defId": "TIEADVANCED",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EMPIRE_NAME_V3",
-                "name": "Military Might Assault Battles"
-            },
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_DARKSIDE_NAME",
-                "name": "Secrets And Shadows Assault Battle"
-            },
             {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/4"
@@ -944,11 +795,6 @@
         "defId": "TIEREAPER",
         "locations": [
             {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_EMPIRE_NAME_V3",
-                "name": "Military Might Assault Battles"
-            },
-            {
                 "type": "Hard Modes (L)",
                 "level": "9-B",
                 "locId": "HARD_LIGHT"
@@ -969,23 +815,12 @@
     {
         "name": "TIE/IN Interceptor Prototype",
         "defId": "TIEINTERCEPTOR",
-        "locations": [
-            {
-                "type": "Proving Grounds",
-                "locId": "EVENT_CONQUEST_UNIT_TRIALS_NAME",
-                "name": "Proving Grounds Conquest Trials"
-            }
-        ]
+        "locations": []
     },
     {
         "name": "Umbaran Starfighter",
         "defId": "UMBARANSTARFIGHTER",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_JEDI_NAME",
-                "name": "Places Of Power Assault Battles"
-            },
             {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/4"
@@ -1013,11 +848,6 @@
                 "type": "Hard Modes (L)",
                 "level": "3-C",
                 "locId": "HARD_LIGHT"
-            },
-            {
-                "type": "Marquee",
-                "locId": "EVENT_MARQUEE_VULTUREDROID_NAME",
-                "name": "Mindless Destruction Marquee Event"
             }
         ]
     },
@@ -1025,11 +855,6 @@
         "name": "Wedge Antilles's X-wing",
         "defId": "XWINGRED2",
         "locations": [
-            {
-                "type": "Assault Battle Event",
-                "locId": "EVENT_ASSAULT_REBEL_NAME",
-                "name": "Rebel Roundup Assault Battle"
-            },
             {
                 "type": "Fleet Arena Store",
                 "cost": "400 Fleet Arena Tokens/4"
