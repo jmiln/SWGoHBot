@@ -37,16 +37,16 @@
     "dependencies": {
         "@swgoh-utils/comlink": "^2.0.0",
         "discord.js": "^14.28.1",
-        "mongodb": "^7.9.1",
+        "mongodb": "^7.10.0",
         "pino": "^10.4.0",
-        "piscina": "^5.3.2",
+        "piscina": "^5.4.0",
         "zod": "^4.6.7"
     },
     "engines": {
         "node": ">=26.1"
     },
     "devDependencies": {
-        "@biomejs/biome": "^2.6.9",
+        "@biomejs/biome": "^2.6.10",
         "@testcontainers/mongodb": "^12.2.2",
         "@types/node": "^26.6.11",
         "discord-api-types": "^0.38.62",
