@@ -8,6 +8,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 Entries from 4.1.0 onward are generated from commit subjects by `npm run changelog:draft`.
 4.0.0 and 3.0.0 predate that and stay as written.
 
+## [6.2.6] - 2026-12-14
+
+### Chores
+
+- Bump setup-node and login-action
+- Package updates
+
 ## [6.2.5] - 2026-12-07
 
 ### Chores
